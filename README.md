@@ -1,18 +1,18 @@
 # Awesome 155 Useful Typescript libraries with stars
 
-## [React Bits](https://github.com/DavidHDev/react-bits) ⭐ 53,025 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-28
+## [React Bits](https://github.com/DavidHDev/react-bits) ⭐ 53,185 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01
 
 An open source collection of animated, interactive & fully customizable React components for building memorable websites.
 
-## [Core](https://github.com/adonisjs/core) ⭐ 19,194 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30
+## [Core](https://github.com/adonisjs/core) ⭐ 19,192 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30
 
 AdonisJS is a TypeScript-first web framework for building web apps and API servers. It comes with support for testing, modern tooling, an ecosystem of official packages, and more.
 
 ## [Inversify Js](https://github.com/inversify/InversifyJS) ⭐ 12,041 | 🐛 2 | 🌐 TypeScript | 📅 2025-11-19
 
-Powerful and lightweight inversion of control container. Moved to <https://github.com/inversify/monorepo> ⭐ 306 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-30
+Powerful and lightweight inversion of control container. Moved to <https://github.com/inversify/monorepo> ⭐ 307 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01
 
-## [Valtio](https://github.com/pmndrs/valtio) ⭐ 10,251 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30
+## [Valtio](https://github.com/pmndrs/valtio) ⭐ 10,251 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01
 
 🧙 Valtio makes proxy-state simple  for React and Vanilla
 
@@ -20,7 +20,7 @@ Powerful and lightweight inversion of control container. Moved to <https://githu
 
 Simple reusable React error boundary component
 
-## [Edit](https://github.com/fmhy/edit) ⭐ 13,034 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-30
+## [Edit](https://github.com/fmhy/edit) ⭐ 13,050 | 🐛 11 | 🌐 JavaScript | 📅 2026-12-01
 
 Make changes to FMHY
 
@@ -28,7 +28,7 @@ Make changes to FMHY
 
 A collection of public resources about how software companies test their software
 
-## [Minisearch](https://github.com/lucaong/minisearch) ⭐ 6,217 | 🐛 14 | 🌐 TypeScript | 📅 2025-09-16
+## [Minisearch](https://github.com/lucaong/minisearch) ⭐ 6,216 | 🐛 14 | 🌐 TypeScript | 📅 2025-09-16
 
 Tiny and powerful JavaScript full-text search engine for browser and Node
 
@@ -44,79 +44,79 @@ Simple, expected, and deterministic best-match sorting of an array in JavaScript
 
 A fast, zero dependency object and array comparison library. Significantly faster than most other deep comparison libraries and has full TypeScript support.
 
-## [Animate Ui](https://github.com/imskyleen/animate-ui) ⭐ 5,172 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-15
+## [Animate Ui](https://github.com/imskyleen/animate-ui) ⭐ 5,195 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30
 
 Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects.
 
-## [Eslint Plugin Perfectionist](https://github.com/azat-io/eslint-plugin-perfectionist) ⭐ 2,937 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29
+## [Eslint Plugin Perfectionist](https://github.com/azat-io/eslint-plugin-perfectionist) ⭐ 2,938 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29
 
 ☂️ ESLint plugin for sorting various data such as objects, imports, types, enums, JSX props, etc.
 
-## [Chakra Ui](https://github.com/chakra-ui/chakra-ui) ⭐ 40,760 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-30
+## [Chakra Ui](https://github.com/chakra-ui/chakra-ui) ⭐ 40,764 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-01
 
 Chakra UI is a component system for building SaaS products with speed ⚡️
 
-## [Outline](https://github.com/outline/outline) ⭐ 41,422 | 🐛 50 | 🌐 TypeScript | 📅 2026-11-30
+## [Outline](https://github.com/outline/outline) ⭐ 41,438 | 🐛 49 | 🌐 TypeScript | 📅 2026-12-01
 
 The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.
 
-## [Fingerprintjs](https://github.com/fingerprintjs/fingerprintjs) ⭐ 28,835 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-05
+## [Fingerprintjs](https://github.com/fingerprintjs/fingerprintjs) ⭐ 28,875 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-05
 
 The most advanced free and open-source browser fingerprinting library
 
-## [Remotion](https://github.com/remotion-dev/remotion) ⭐ 76,754 | 🐛 174 | 🌐 TypeScript | 📅 2026-11-30
+## [Remotion](https://github.com/remotion-dev/remotion) ⭐ 77,048 | 🐛 170 | 🌐 TypeScript | 📅 2026-12-01
 
 🎥      Make videos programmatically with React
 
-## [Rxdb](https://github.com/pubkey/rxdb) ⭐ 23,449 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
+## [Rxdb](https://github.com/pubkey/rxdb) ⭐ 23,449 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-01
 
 A fast, local first, reactive Database for JavaScript Applications <https://rxdb.info/>
 
-## [Shiki](https://github.com/shikijs/shiki) ⭐ 13,959 | 🐛 117 | 🌐 TypeScript | 📅 2026-11-02
+## [Shiki](https://github.com/shikijs/shiki) ⭐ 13,962 | 🐛 117 | 🌐 TypeScript | 📅 2026-11-02
 
 A beautiful yet powerful syntax highlighter
 
-## [Markmap](https://github.com/markmap/markmap) ⭐ 13,317 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-23
+## [Markmap](https://github.com/markmap/markmap) ⭐ 13,323 | 🐛 35 | 🌐 TypeScript | 📅 2026-12-01
 
 Build mindmaps with plain text
 
-## [Juice Shop](https://github.com/juice-shop/juice-shop) ⭐ 14,585 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30
+## [Juice Shop](https://github.com/juice-shop/juice-shop) ⭐ 14,604 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30
 
 OWASP Juice Shop: Probably the most modern and sophisticated insecure web application
 
-## [Sigma Js](https://github.com/jacomyal/sigma.js) ⭐ 12,260 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27
+## [Sigma Js](https://github.com/jacomyal/sigma.js) ⭐ 12,263 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27
 
 A JavaScript library aimed at visualizing graphs of thousands of nodes and edges
 
-## [Shadcn Admin](https://github.com/satnaing/shadcn-admin) ⭐ 17,035 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-29
+## [Shadcn Admin](https://github.com/satnaing/shadcn-admin) ⭐ 17,046 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-29
 
 Admin Dashboard UI built with Shadcn and Vite.
 
-## [Nuqs](https://github.com/47ng/nuqs) ⭐ 10,920 | 🐛 56 | 🌐 TypeScript | 📅 2026-11-27
+## [Nuqs](https://github.com/47ng/nuqs) ⭐ 10,921 | 🐛 58 | 🌐 TypeScript | 📅 2026-12-01
 
 Type-safe search params state manager for React frameworks - Like useState, but stored in the URL query string.
 
-## [Ts Reset](https://github.com/mattpocock/ts-reset) ⭐ 8,653 | 🐛 54 | 🌐 TypeScript | 📅 2026-04-01
+## [Ts Reset](https://github.com/mattpocock/ts-reset) ⭐ 8,654 | 🐛 54 | 🌐 TypeScript | 📅 2026-04-01
 
 A 'CSS reset' for TypeScript, improving types for common JavaScript API's
 
-## [Mockoon](https://github.com/mockoon/mockoon) ⭐ 8,507 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-30
+## [Mockoon](https://github.com/mockoon/mockoon) ⭐ 8,510 | 🐛 30 | 🌐 TypeScript | 📅 2026-12-01
 
 Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open source.
 
-## [Neverthrow](https://github.com/supermacro/neverthrow) ⭐ 7,778 | 🐛 95 | 🌐 TypeScript | 📅 2026-02-14
+## [Neverthrow](https://github.com/supermacro/neverthrow) ⭐ 7,779 | 🐛 95 | 🌐 TypeScript | 📅 2026-02-14
 
 Type-Safe Errors for JS & TypeScript
 
-## [Typehero](https://github.com/typehero/typehero) ⭐ 6,639 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-21
+## [Typehero](https://github.com/typehero/typehero) ⭐ 6,640 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-21
 
 Connect, collaborate, and grow with a community of TypeScript developers
 
-## [Nango](https://github.com/NangoHQ/nango) ⭐ 13,352 | 🐛 128 | 🌐 TypeScript | 📅 2026-11-30
+## [Nango](https://github.com/NangoHQ/nango) ⭐ 13,362 | 🐛 115 | 🌐 TypeScript | 📅 2026-12-01
 
 A single API for all your integrations.
 
-## [Iconify](https://github.com/iconify/iconify) ⭐ 6,424 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-26
+## [Iconify](https://github.com/iconify/iconify) ⭐ 6,424 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-26
 
 Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto Emoji and many other open source icon sets (over 150 icon sets and 200k icons). SVG framework, React, Vue and Svelte components!
 
@@ -124,15 +124,15 @@ Universal icon framework. One syntax for FontAwesome, Material Design Icons, Das
 
 Safely serialize JavaScript expressions to a superset of JSON, which includes Dates, BigInts, and more.
 
-## [Fast Check](https://github.com/dubzzz/fast-check) ⭐ 5,339 | 🐛 58 | 🌐 TypeScript | 📅 2026-11-30
+## [Fast Check](https://github.com/dubzzz/fast-check) ⭐ 5,350 | 🐛 60 | 🌐 TypeScript | 📅 2026-12-01
 
 Property based testing framework for JavaScript (like QuickCheck) written in TypeScript
 
-## [Overlay Scrollbars](https://github.com/KingSora/OverlayScrollbars) ⭐ 5,249 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-17
+## [Overlay Scrollbars](https://github.com/KingSora/OverlayScrollbars) ⭐ 5,251 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-17
 
 A javascript scrollbar plugin that hides the native scrollbars, provides custom styleable overlay scrollbars, and preserves the native functionality and feel.
 
-## [Nestjs Boilerplate](https://github.com/brocoders/nestjs-boilerplate) ⭐ 4,430 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-30
+## [Nestjs Boilerplate](https://github.com/brocoders/nestjs-boilerplate) ⭐ 4,430 | 🐛 53 | 🌐 TypeScript | 📅 2026-12-01
 
 NestJS boilerplate. Auth, TypeORM, Mongoose, Postgres, MongoDB, Mailing, I18N, Docker.
 
@@ -144,7 +144,7 @@ A tiny (\~650 B) & modern library for keybindings.
 
 Ollama JavaScript library
 
-## [Kibo](https://github.com/shadcnblocks/kibo) ⭐ 3,994 | 🐛 34 | 🌐 TypeScript | 📅 2026-05-04
+## [Kibo](https://github.com/shadcnblocks/kibo) ⭐ 3,995 | 🐛 34 | 🌐 TypeScript | 📅 2026-05-04
 
 A custom registry of composable, accessible and extensible components designed for use with shadcn/ui. Free and open source, forever.
 
@@ -156,7 +156,7 @@ Postgres Explain Visualizer 2
 
 pgTyped - Typesafe SQL in TypeScript
 
-## [Devalue](https://github.com/sveltejs/devalue) ⭐ 2,816 | 🐛 31 | 🌐 JavaScript | 📅 2026-11-24
+## [Devalue](https://github.com/sveltejs/devalue) ⭐ 2,816 | 🐛 30 | 🌐 JavaScript | 📅 2026-11-30
 
 Gets the job done when JSON.stringify can't
 
@@ -164,115 +164,115 @@ Gets the job done when JSON.stringify can't
 
 Collection of TypeScript type challenges with online judge
 
-## [Slidev](https://github.com/slidevjs/slidev) ⭐ 49,684 | 🐛 192 | 🌐 TypeScript | 📅 2026-11-29
+## [Slidev](https://github.com/slidevjs/slidev) ⭐ 49,703 | 🐛 199 | 🌐 TypeScript | 📅 2026-11-29
 
 Presentation Slides for Developers
 
-## [Trpc](https://github.com/trpc/trpc) ⭐ 40,925 | 🐛 87 | 🌐 TypeScript | 📅 2026-11-30
+## [Trpc](https://github.com/trpc/trpc) ⭐ 40,950 | 🐛 93 | 🌐 TypeScript | 📅 2026-12-01
 
 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
 
-## [Puter](https://github.com/HeyPuter/puter) ⭐ 44,299 | 🐛 37 | 🌐 TypeScript | 📅 2026-11-30
+## [Puter](https://github.com/HeyPuter/puter) ⭐ 44,307 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-01
 
 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
 
-## [Lossless Cut](https://github.com/mifi/lossless-cut) ⭐ 46,556 | 🐛 196 | 🌐 TypeScript | 📅 2026-11-25
+## [Lossless Cut](https://github.com/mifi/lossless-cut) ⭐ 46,601 | 🐛 196 | 🌐 TypeScript | 📅 2026-11-25
 
 The swiss army knife of lossless video/audio editing
 
-## [Continue](https://github.com/continuedev/continue) ⭐ 36,591 | 🐛 858 | 🌐 TypeScript | 📅 2026-11-29
+## [Continue](https://github.com/continuedev/continue) ⭐ 36,599 | 🐛 860 | 🌐 TypeScript | 📅 2026-11-29
 
 ⏩ Ship faster with Continuous AI. Open-source CLI that can be used in TUI mode as a coding agent or Headless mode to run background agents
 
-## [Nx](https://github.com/nrwl/nx) ⭐ 29,497 | 🐛 410 | 🌐 TypeScript | 📅 2026-11-30
+## [Nx](https://github.com/nrwl/nx) ⭐ 29,502 | 🐛 404 | 🌐 TypeScript | 📅 2026-12-01
 
 Get to green PRs in half the time. Nx optimizes your builds, scales your CI, and fixes failed PRs. Built for developers and AI agents.
 
-## [Budibase](https://github.com/Budibase/budibase) ⭐ 28,463 | 🐛 297 | 🌐 TypeScript | 📅 2026-11-30
+## [Budibase](https://github.com/Budibase/budibase) ⭐ 28,465 | 🐛 300 | 🌐 TypeScript | 📅 2026-12-01
 
 Create business apps and automate workflows in minutes. Supports PostgreSQL, MySQL, MariaDB, MSSQL, MongoDB, Rest API, Docker, K8s, and more 🚀 No code / Low code platform..
 
-## [Dockge](https://github.com/louislam/dockge) ⭐ 24,940 | 🐛 176 | 🌐 TypeScript | 📅 2026-10-23
+## [Dockge](https://github.com/louislam/dockge) ⭐ 24,948 | 🐛 176 | 🌐 TypeScript | 📅 2026-10-23
 
 A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager
 
-## [Teable](https://github.com/teableio/teable) ⭐ 22,039 | 🐛 153 | 🌐 TypeScript | 📅 2026-11-30
+## [Teable](https://github.com/teableio/teable) ⭐ 22,044 | 🐛 153 | 🌐 TypeScript | 📅 2026-12-01
 
 ✨ The Next Gen Airtable Alternative: No-Code Postgres
 
-## [Unocss](https://github.com/unocss/unocss) ⭐ 18,994 | 🐛 98 | 🌐 TypeScript | 📅 2026-11-30
+## [Unocss](https://github.com/unocss/unocss) ⭐ 18,988 | 🐛 91 | 🌐 TypeScript | 📅 2026-12-01
 
 The instant on-demand atomic CSS engine.
 
-## [Motion Canvas](https://github.com/motion-canvas/motion-canvas) ⭐ 20,593 | 🐛 181 | 🌐 TypeScript | 📅 2026-07-02
+## [Motion Canvas](https://github.com/motion-canvas/motion-canvas) ⭐ 20,647 | 🐛 181 | 🌐 TypeScript | 📅 2026-07-02
 
 Visualize Your Ideas With Code
 
-## [Elysia](https://github.com/elysiajs/elysia) ⭐ 19,433 | 🐛 421 | 🌐 TypeScript | 📅 2026-11-25
+## [Elysia](https://github.com/elysiajs/elysia) ⭐ 19,447 | 🐛 421 | 🌐 TypeScript | 📅 2026-11-25
 
 Ergonomic Framework for Humans
 
-## [Bolt New](https://github.com/stackblitz/bolt.new) ⭐ 16,615 | 🐛 8,186 | 🌐 TypeScript | 📅 2024-12-17
+## [Bolt New](https://github.com/stackblitz/bolt.new) ⭐ 16,617 | 🐛 8,185 | 🌐 TypeScript | 📅 2024-12-17
 
 Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: <https://support.bolt.new/> -- Community Support: <https://discord.com/invite/stackblitz>
 
-## [Cap](https://github.com/CapSoftware/Cap) ⭐ 25,808 | 🐛 491 | 🌐 Rust | 📅 2026-11-30
+## [Cap](https://github.com/CapSoftware/Cap) ⭐ 25,851 | 🐛 518 | 🌐 Rust | 📅 2026-12-01
 
 Open source Loom alternative. Beautiful, shareable screen recordings.
 
-## [Faker](https://github.com/faker-js/faker) ⭐ 15,567 | 🐛 93 | 🌐 TypeScript | 📅 2026-11-29
+## [Faker](https://github.com/faker-js/faker) ⭐ 15,569 | 🐛 103 | 🌐 TypeScript | 📅 2026-12-01
 
 Generate massive amounts of fake data in the browser and node.js
 
-## [Pglite](https://github.com/electric-sql/pglite) ⭐ 16,391 | 🐛 172 | 🌐 TypeScript | 📅 2026-11-27
+## [Pglite](https://github.com/electric-sql/pglite) ⭐ 16,397 | 🐛 177 | 🌐 TypeScript | 📅 2026-11-30
 
 Embeddable Postgres with real-time, reactive bindings.
 
-## [Dexie Js](https://github.com/dexie/Dexie.js) ⭐ 14,695 | 🐛 596 | 🌐 TypeScript | 📅 2026-11-28
+## [Dexie Js](https://github.com/dexie/Dexie.js) ⭐ 14,696 | 🐛 596 | 🌐 TypeScript | 📅 2026-11-28
 
 A Minimalistic Wrapper for IndexedDB
 
-## [Quicktype](https://github.com/glideapps/quicktype) ⭐ 13,918 | 🐛 250 | 🌐 TypeScript | 📅 2026-10-30
+## [Quicktype](https://github.com/glideapps/quicktype) ⭐ 13,921 | 🐛 250 | 🌐 TypeScript | 📅 2026-10-30
 
 Generate types and converters from JSON, Schema, and GraphQL
 
-## [Peerjs](https://github.com/peers/peerjs) ⭐ 13,526 | 🐛 206 | 🌐 TypeScript | 📅 2026-02-27
+## [Peerjs](https://github.com/peers/peerjs) ⭐ 13,527 | 🐛 206 | 🌐 TypeScript | 📅 2026-02-27
 
 Simple peer-to-peer with WebRTC.
 
-## [Open Saas](https://github.com/wasp-lang/open-saas) ⭐ 16,514 | 🐛 104 | 🌐 MDX | 📅 2026-11-25
+## [Open Saas](https://github.com/wasp-lang/open-saas) ⭐ 16,521 | 🐛 104 | 🌐 MDX | 📅 2026-11-25
 
 A free, open-source SaaS app starter for React & Node.js with superpowers. Full-featured. Community-driven.
 
-## [Trigger Dev](https://github.com/triggerdotdev/trigger.dev) ⭐ 16,850 | 🐛 270 | 🌐 TypeScript | 📅 2026-11-30
+## [Trigger Dev](https://github.com/triggerdotdev/trigger.dev) ⭐ 16,857 | 🐛 271 | 🌐 TypeScript | 📅 2026-12-01
 
 Trigger.dev – build and deploy fully‑managed AI agents and workflows
 
-## [Satori](https://github.com/vercel/satori) ⭐ 14,230 | 🐛 173 | 🌐 TypeScript | 📅 2026-11-30
+## [Satori](https://github.com/vercel/satori) ⭐ 14,233 | 🐛 173 | 🌐 TypeScript | 📅 2026-12-01
 
 Enlightened library to convert HTML and CSS to SVG
 
-## [Effect](https://github.com/Effect-TS/effect) ⭐ 17,778 | 🐛 238 | 🌐 TypeScript | 📅 2026-11-30
+## [Effect](https://github.com/Effect-TS/effect) ⭐ 17,800 | 🐛 261 | 🌐 TypeScript | 📅 2026-12-01
 
 Build production-ready applications in TypeScript
 
-## [Tsup](https://github.com/egoist/tsup) ⭐ 11,367 | 🐛 400 | 🌐 TypeScript | 📅 2026-11-30
+## [Tsup](https://github.com/egoist/tsup) ⭐ 11,374 | 🐛 400 | 🌐 TypeScript | 📅 2026-12-01
 
 The simplest and fastest way to bundle your TypeScript libraries.
 
-## [Node Canvas](https://github.com/Automattic/node-canvas) ⭐ 10,709 | 🐛 413 | 🌐 JavaScript | 📅 2026-11-29
+## [Node Canvas](https://github.com/Automattic/node-canvas) ⭐ 10,709 | 🐛 413 | 🌐 JavaScript | 📅 2026-12-01
 
 Node canvas is a Cairo backed Canvas implementation for NodeJS.
 
-## [Nitro](https://github.com/nitrojs/nitro) ⭐ 11,463 | 🐛 208 | 🌐 TypeScript | 📅 2026-11-25
+## [Nitro](https://github.com/nitrojs/nitro) ⭐ 11,480 | 🐛 196 | 🌐 TypeScript | 📅 2026-12-01
 
 Next Generation Server Toolkit. Create web servers with everything you need and deploy them wherever you prefer.
 
-## [Ncc](https://github.com/vercel/ncc) ⭐ 9,839 | 🐛 226 | 🌐 JavaScript | 📅 2026-08-13
+## [Ncc](https://github.com/vercel/ncc) ⭐ 9,839 | 🐛 226 | 🌐 JavaScript | 📅 2026-12-01
 
 Compile a Node.js project into a single file. Supports TypeScript, binary addons, dynamic requires.
 
-## [Ariakit](https://github.com/ariakit/ariakit) ⭐ 8,661 | 🐛 65 | 🌐 TypeScript | 📅 2026-11-30
+## [Ariakit](https://github.com/ariakit/ariakit) ⭐ 8,662 | 🐛 66 | 🌐 TypeScript | 📅 2026-12-01
 
 Toolkit with accessible components, styles, and examples for your next web app
 
@@ -280,15 +280,15 @@ Toolkit with accessible components, styles, and examples for your next web app
 
 Generate TypeScript types from OpenAPI 3 specs
 
-## [Arktype](https://github.com/arktypeio/arktype) ⭐ 7,888 | 🐛 196 | 🌐 TypeScript | 📅 2026-11-30
+## [Arktype](https://github.com/arktypeio/arktype) ⭐ 7,887 | 🐛 197 | 🌐 TypeScript | 📅 2026-12-01
 
 TypeScript's 1:1 validator, optimized from editor to runtime
 
-## [Eslint Plugin Import](https://github.com/import-js/eslint-plugin-import) ⭐ 5,957 | 🐛 609 | 🌐 JavaScript | 📅 2026-08-23
+## [Eslint Plugin Import](https://github.com/import-js/eslint-plugin-import) ⭐ 5,958 | 🐛 610 | 🌐 JavaScript | 📅 2026-08-23
 
 ESLint plugin with rules that help validate proper imports.
 
-## [Toolkit](https://github.com/actions/toolkit) ⭐ 5,922 | 🐛 627 | 🌐 TypeScript | 📅 2026-11-11
+## [Toolkit](https://github.com/actions/toolkit) ⭐ 5,922 | 🐛 626 | 🌐 TypeScript | 📅 2026-11-11
 
 The GitHub ToolKit for developing GitHub Actions.
 
@@ -296,23 +296,23 @@ The GitHub ToolKit for developing GitHub Actions.
 
 A client-side server to build, test and share your JavaScript app
 
-## [Create Better T Stack](https://github.com/AmanVarshney01/create-better-t-stack) ⭐ 5,872 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-30
+## [Create Better T Stack](https://github.com/AmanVarshney01/create-better-t-stack) ⭐ 5,874 | 🐛 92 | 🌐 TypeScript | 📅 2026-12-01
 
 A modern CLI tool for scaffolding end-to-end type-safe TypeScript projects with best practices and customizable configurations
 
-## [Cherry Markdown](https://github.com/Tencent/cherry-markdown) ⭐ 4,942 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-30
+## [Cherry Markdown](https://github.com/Tencent/cherry-markdown) ⭐ 4,944 | 🐛 148 | 🌐 TypeScript | 📅 2026-12-01
 
 ✨ A Markdown Editor
 
-## [Positron](https://github.com/posit-dev/positron) ⭐ 4,361 | 🐛 1,752 | 🌐 TypeScript | 📅 2026-11-30
+## [Positron](https://github.com/posit-dev/positron) ⭐ 4,361 | 🐛 1,749 | 🌐 TypeScript | 📅 2026-12-01
 
 Positron, a next-generation data science IDE
 
-## [Hint](https://github.com/webhintio/hint) ⭐ 3,702 | 🐛 531 | 🌐 TypeScript | 📅 2026-07-21
+## [Hint](https://github.com/webhintio/hint) ⭐ 3,703 | 🐛 531 | 🌐 TypeScript | 📅 2026-07-21
 
 💡 A hinting engine for the web
 
-## [Garden](https://github.com/garden-io/garden) ⭐ 3,624 | 🐛 248 | 🌐 TypeScript | 📅 2026-08-24
+## [Garden](https://github.com/garden-io/garden) ⭐ 3,625 | 🐛 248 | 🌐 TypeScript | 📅 2026-08-24
 
 Automation for Kubernetes development and testing. Spin up production-like environments for development, testing, and CI on demand. Use the same configuration and workflows at every step of the process. Speed up your builds and test runs via shared result caching
 
@@ -320,23 +320,23 @@ Automation for Kubernetes development and testing. Spin up production-like envir
 
 modular high-performance TypeScript framework
 
-## [Pages Cms](https://github.com/pages-cms/pages-cms) ⭐ 4,327 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-30
+## [Pages Cms](https://github.com/pages-cms/pages-cms) ⭐ 4,339 | 🐛 49 | 🌐 TypeScript | 📅 2026-12-01
 
 The No-Hassle CMS for Static Sites Generators
 
-## [Ffcreator](https://github.com/tnfe/FFCreator) ⭐ 3,165 | 🐛 180 | 🌐 JavaScript | 📅 2024-12-19
+## [Ffcreator](https://github.com/tnfe/FFCreator) ⭐ 3,164 | 🐛 180 | 🌐 JavaScript | 📅 2024-12-19
 
 A fast video processing library based on node.js (一个基于node.js的高速视频制作库)
 
-## [Spectral](https://github.com/stoplightio/spectral) ⭐ 3,266 | 🐛 229 | 🌐 TypeScript | 📅 2026-11-30
+## [Spectral](https://github.com/stoplightio/spectral) ⭐ 3,266 | 🐛 229 | 🌐 TypeScript | 📅 2026-12-01
 
 A flexible JSON/YAML linter for creating automated style guides, with baked in support for OpenAPI (v3.1, v3.0, and v2.0), Arazzo v1.0, as well as AsyncAPI v2.x.
 
-## [Animata](https://github.com/codse/animata) ⭐ 3,028 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30
+## [Animata](https://github.com/codse/animata) ⭐ 3,029 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01
 
 Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate.
 
-## [Capsize](https://github.com/seek-oss/capsize) ⭐ 1,736 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-17
+## [Capsize](https://github.com/seek-oss/capsize) ⭐ 1,737 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-17
 
 Flipping how we define typography in CSS.
 
@@ -352,15 +352,15 @@ Make Prettier organize your imports using the TypeScript language service API.
 
 CLI tool to initialize a React Native application with Expo. Provides options to include Typescript, file-based routing via Expo Router, configuration based routing via pure React Navigation, styling via Nativewind, Restyle, Unistyles, StyleSheets, or Tamagui, and/or backend as a service such as Firebase and Supabase.
 
-## [Magicast](https://github.com/unjs/magicast) ⭐ 2,478 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-29
+## [Magicast](https://github.com/unjs/magicast) ⭐ 2,478 | 🐛 36 | 🌐 TypeScript | 📅 2026-12-01
 
 🧀  Programmatically modify JavaScript and TypeScript source codes with a simplified, elegant and familiar syntax powered by recast and babel.
 
-## [Gitprofile](https://github.com/arifszn/gitprofile) ⭐ 2,328 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-16
+## [Gitprofile](https://github.com/arifszn/gitprofile) ⭐ 2,330 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-16
 
 🚀 Create and publish a dynamic portfolio by just providing your GitHub username.
 
-## [Worker](https://github.com/graphile/worker) ⭐ 2,459 | 🐛 51 | 🌐 TypeScript | 📅 2026-11-25
+## [Worker](https://github.com/graphile/worker) ⭐ 2,460 | 🐛 51 | 🌐 TypeScript | 📅 2026-12-01
 
 High performance Node.js/PostgreSQL job queue (also suitable for getting jobs generated by PostgreSQL triggers/functions out into a different work queue)
 
@@ -368,7 +368,7 @@ High performance Node.js/PostgreSQL job queue (also suitable for getting jobs ge
 
 Replace Copilot local AI
 
-## [Data Client](https://github.com/reactive/data-client) ⭐ 2,039 | 🐛 37 | 🌐 TypeScript | 📅 2026-11-30
+## [Data Client](https://github.com/reactive/data-client) ⭐ 2,039 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-01
 
 Async State Management without the Management. REST, GraphQL, SSE, Websockets
 
@@ -376,19 +376,19 @@ Async State Management without the Management. REST, GraphQL, SSE, Websockets
 
 Node.js "fs" and browser "File System API" adapters and in-memory implementations 👍
 
-## [Connect Es](https://github.com/connectrpc/connect-es) ⭐ 1,840 | 🐛 78 | 🌐 TypeScript | 📅 2026-11-30
+## [Connect Es](https://github.com/connectrpc/connect-es) ⭐ 1,840 | 🐛 67 | 🌐 TypeScript | 📅 2026-12-01
 
 The TypeScript implementation of Connect: Protobuf RPC that works.
 
-## [Javascript](https://github.com/clerk/javascript) ⭐ 1,786 | 🐛 167 | 🌐 TypeScript | 📅 2026-11-30
+## [Javascript](https://github.com/clerk/javascript) ⭐ 1,786 | 🐛 169 | 🌐 TypeScript | 📅 2026-12-01
 
 Official JavaScript repository for Clerk authentication
 
-## [Node Pg Migrate](https://github.com/salsita/node-pg-migrate) ⭐ 1,496 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-26
+## [Node Pg Migrate](https://github.com/salsita/node-pg-migrate) ⭐ 1,495 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-30
 
 Node.js database migration management for PostgreSQL
 
-## [True Myth](https://github.com/true-myth/true-myth) ⭐ 1,373 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-19
+## [True Myth](https://github.com/true-myth/true-myth) ⭐ 1,373 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-01
 
 Safe and idiomatic TypeScript types to handle null, error, and async code handling: Maybe, Result, and Task types that are really nice.
 
@@ -396,9 +396,9 @@ Safe and idiomatic TypeScript types to handle null, error, and async code handli
 
 Introduction to Functional Programming using TypeScript and fp-ts.
 
-## [Haystack Editor](https://github.com/haystackeditor/haystack-editor) ⭐ 1,290 | 🐛 31 | 🌐 TypeScript | 📅 2025-02-17
+## [Haystack Editor](https://github.com/haystackeditor/haystack-editor) ⭐ 1,291 | 🐛 31 | 🌐 TypeScript | 📅 2025-02-17
 
-## [Reg Suit](https://github.com/reg-viz/reg-suit) ⭐ 1,310 | 🐛 73 | 🌐 TypeScript | 📅 2026-11-28
+## [Reg Suit](https://github.com/reg-viz/reg-suit) ⭐ 1,310 | 🐛 73 | 🌐 TypeScript | 📅 2026-11-30
 
 :recycle: Visual Regression Testing tool
 
@@ -406,15 +406,15 @@ Introduction to Functional Programming using TypeScript and fp-ts.
 
 You take some Shiki, add a hint of TypeScript compiler, and 🎉 incredible static code samples
 
-## [Unstorage](https://github.com/unjs/unstorage) ⭐ 2,665 | 🐛 148 | 🌐 TypeScript | 📅 2026-11-30
+## [Unstorage](https://github.com/unjs/unstorage) ⭐ 2,665 | 🐛 151 | 🌐 TypeScript | 📅 2026-12-01
 
 💾 Unstorage provides an async Key-Value storage API with conventional features like multi driver mounting, watching and working with metadata, dozens of built-in drivers and a tiny core.
 
-## [Redocly Cli](https://github.com/Redocly/redocly-cli) ⭐ 1,566 | 🐛 188 | 🌐 TypeScript | 📅 2026-11-30
+## [Redocly Cli](https://github.com/Redocly/redocly-cli) ⭐ 1,567 | 🐛 186 | 🌐 TypeScript | 📅 2026-12-01
 
 ⚒️ Redocly CLI makes OpenAPI easy. Lint/validate to any standard, generate beautiful docs, and more.
 
-## [Test Reporter](https://github.com/dorny/test-reporter) ⭐ 1,188 | 🐛 113 | 🌐 TypeScript | 📅 2026-11-29
+## [Test Reporter](https://github.com/dorny/test-reporter) ⭐ 1,188 | 🐛 114 | 🌐 TypeScript | 📅 2026-11-29
 
 Displays test results from popular testing frameworks directly in GitHub
 
@@ -422,7 +422,7 @@ Displays test results from popular testing frameworks directly in GitHub
 
 A git diff component
 
-## [Eslint Plugin Functional](https://github.com/eslint-functional/eslint-plugin-functional) ⭐ 1,004 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-29
+## [Eslint Plugin Functional](https://github.com/eslint-functional/eslint-plugin-functional) ⭐ 1,004 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-01
 
 ESLint rules to disable mutation and promote fp in JavaScript and TypeScript.
 
@@ -442,11 +442,11 @@ A typescript package to execute JavaScript and TypeScript code in a webassembly 
 
 Package to separate no-unused-vars and no-unused-imports for eslint as well as providing an autofixer for the latter.
 
-## [Css Hooks](https://github.com/css-hooks/css-hooks) ⭐ 609 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29
+## [Css Hooks](https://github.com/css-hooks/css-hooks) ⭐ 609 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01
 
 Hook into advanced CSS features from native inline styles.
 
-## [Suites](https://github.com/suites-dev/suites) ⭐ 546 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-28
+## [Suites](https://github.com/suites-dev/suites) ⭐ 546 | 🐛 33 | 🌐 TypeScript | 📅 2026-12-01
 
 A unit testing framework for TypeScript backends working with inversion of control and dependency injection
 
@@ -462,7 +462,7 @@ Starter template for VS Code Extension
 
 ESLint plugin with rules to help you achieve a scalable, consistent, and well-structured project. Define your folder structure, file composition, advanced naming conventions, and create independent modules. react folder structure react project structure react file structure react folder structure react folder structure react folder structure native
 
-## [Fake Rest](https://github.com/marmelab/FakeRest) ⭐ 454 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-28
+## [Fake Rest](https://github.com/marmelab/FakeRest) ⭐ 454 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01
 
 Patch fetch/XMLHttpRequest to fake a REST API server in the browser, based on JSON data.
 
@@ -476,7 +476,7 @@ Starter template with blog clone as project
 
 A curated list of advanced type level madness
 
-## [Fettle](https://github.com/mehatab/fettle) ⭐ 281 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30
+## [Fettle](https://github.com/mehatab/fettle) ⭐ 281 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01
 
 Free GitHub-powered beautiful status page utilizing GitHub Pages, Actions, and Issues for real-time updates and incident management. Make sure to share love by giving it a star.🌟
 
@@ -500,7 +500,7 @@ Tab component for Ink 🌈
 
 Collection of essential React Hooks Utilities.
 
-## [Adblocker](https://github.com/ghostery/adblocker) ⭐ 1,018 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-29
+## [Adblocker](https://github.com/ghostery/adblocker) ⭐ 1,018 | 🐛 33 | 🌐 TypeScript | 📅 2026-12-01
 
 Efficient embeddable adblocker library
 
@@ -520,7 +520,7 @@ ESLint parser, plugin, and rule set for GraphQL (for schema and operations). Eas
 
 A VS Code extension to visualize deoptimizations in your JavaScript and TypeScript code running in V8 (i.e., NodeJS, Edge, Chrome, etc.).
 
-## [Eslint Plugin Boundaries](https://github.com/javierbrea/eslint-plugin-boundaries) ⭐ 1,026 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-30
+## [Eslint Plugin Boundaries](https://github.com/javierbrea/eslint-plugin-boundaries) ⭐ 1,026 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-01
 
 Eslint plugin checking architecture boundaries between elements
 
@@ -528,15 +528,15 @@ Eslint plugin checking architecture boundaries between elements
 
 Commandline tool to run Amazon Lambda function on local machines.
 
-## [Seroval](https://github.com/lxsmnsyc/seroval) ⭐ 744 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-28
+## [Seroval](https://github.com/lxsmnsyc/seroval) ⭐ 743 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01
 
 Stringify JS values
 
-## [Eslint Plugin Import X](https://github.com/un-ts/eslint-plugin-import-x) ⭐ 786 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-27
+## [Eslint Plugin Import X](https://github.com/un-ts/eslint-plugin-import-x) ⭐ 787 | 🐛 29 | 🌐 TypeScript | 📅 2026-12-01
 
 `eslint-plugin-import-x` is a fork of `eslint-plugin-import` that aims to provide a more performant and more lightweight version of the original plugin.
 
-## [Ungh](https://github.com/unjs/ungh) ⭐ 693 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-29
+## [Ungh](https://github.com/unjs/ungh) ⭐ 694 | 🐛 34 | 🌐 TypeScript | 📅 2026-12-01
 
 🐙 Unlimited access to github API
 
@@ -552,7 +552,7 @@ VS Code extension of JSON Crack. Convert your JSON files into graphs with a sing
 
 JavaScript object that creates unique CSS selector for given element.
 
-## [Playwright Bdd](https://github.com/vitalets/playwright-bdd) ⭐ 839 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-27
+## [Playwright Bdd](https://github.com/vitalets/playwright-bdd) ⭐ 841 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-27
 
 BDD testing with Playwright runner
 
@@ -560,7 +560,7 @@ BDD testing with Playwright runner
 
 Sentry for Development
 
-## [Unplugin Fonts](https://github.com/cssninjaStudio/unplugin-fonts) ⭐ 430 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-20
+## [Unplugin Fonts](https://github.com/cssninjaStudio/unplugin-fonts) ⭐ 429 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-20
 
 Universal Webfont loader - Unfonts - based on <https://web.dev/optimize-webfont-loading/>
 
@@ -568,7 +568,7 @@ Universal Webfont loader - Unfonts - based on <https://web.dev/optimize-webfont-
 
 Browser extension for learning languages with watching movies and TV shows
 
-## [Js X Ray](https://github.com/NodeSecure/js-x-ray) ⭐ 288 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30
+## [Js X Ray](https://github.com/NodeSecure/js-x-ray) ⭐ 288 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01
 
 JavaScript & Node.js open-source SAST scanner. A static analyser for detecting most common malicious patterns 🔬.
 
@@ -576,7 +576,7 @@ JavaScript & Node.js open-source SAST scanner. A static analyser for detecting m
 
 A set of utility and general-purpose React hooks.
 
-## [Eslint Plugin Package Json](https://github.com/JoshuaKGoldberg/eslint-plugin-package-json) ⭐ 264 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-30
+## [Eslint Plugin Package Json](https://github.com/JoshuaKGoldberg/eslint-plugin-package-json) ⭐ 264 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-01
 
 Rules for consistent, readable, and valid package.json files. 🗂️
 
@@ -588,7 +588,7 @@ Javascript Data Structure & TypeScript Data Structure. Heap, Binary Tree, Red Bl
 
 This ESLint plugin provides linting rules for YAML.
 
-## [Import In The Middle](https://github.com/nodejs/import-in-the-middle) ⭐ 174 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-30
+## [Import In The Middle](https://github.com/nodejs/import-in-the-middle) ⭐ 174 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-30
 
 Like `require-in-the-middle`, but for ESM import
 
@@ -600,7 +600,7 @@ CSS to TailwindCSS 3.x converter extension for Visual Studio Code
 
 A small, type-safe DI library optimized for hono.js.
 
-## [Puppeteer Pro](https://github.com/fast-facts/puppeteer-pro) ⭐ 58 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-27
+## [Puppeteer Pro](https://github.com/fast-facts/puppeteer-pro) ⭐ 58 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01
 
 A simple puppeteer wrapper to enable useful plugins with ease
 
@@ -610,13 +610,13 @@ A simple puppeteer wrapper to enable useful plugins with ease
 
 A Vite plugin for seamless integration with ngrok, allowing you to easily share your local development server with anyone, anywhere.
 
-## [Package Build Stats](https://github.com/pastelsky/package-build-stats) ⭐ 107 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-21
+## [Package Build Stats](https://github.com/pastelsky/package-build-stats) ⭐ 107 | 🐛 38 | 🌐 TypeScript | 📅 2026-12-01
 
 This is the cloud function that powers the core of building, minifying and gzipping of packages in bundlephobia
 
 # 71 Useful Javascript libraries
 
-## [Dev Ops](https://github.com/Pradumnasaraf/DevOps) ⭐ 3,286 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-20
+## [Dev Ops](https://github.com/Pradumnasaraf/DevOps) ⭐ 3,287 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-20
 
 I created this repository to keep my learning, notes, and code in one place for various tools in DevOps. Now, it's helping thousands of learners, practitioners, and professionals every day in their DevOps journey.
 
@@ -624,11 +624,11 @@ I created this repository to keep my learning, notes, and code in one place for 
 
 GitHub's Web Component collection.
 
-## [Html Boilerplate](https://github.com/h5bp/html5-boilerplate) ⭐ 57,709 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-17
+## [Html Boilerplate](https://github.com/h5bp/html5-boilerplate) ⭐ 57,712 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-01
 
 A professional front-end template for building fast, robust, and adaptable web apps or sites.
 
-## [Knip](https://github.com/webpro-nl/knip) ⭐ 12,754 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-30
+## [Knip](https://github.com/webpro-nl/knip) ⭐ 12,759 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-01
 
 ✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!
 
@@ -636,15 +636,15 @@ A professional front-end template for building fast, robust, and adaptable web a
 
 ✨ A framework-agnostic tool that converts any layout into a drag-to-swap one with just a few lines of code <https://swapy.tahazsh.com/>
 
-## [Size Limit](https://github.com/ai/size-limit) ⭐ 7,054 | 🐛 20 | 🌐 JavaScript | 📅 2026-11-10
+## [Size Limit](https://github.com/ai/size-limit) ⭐ 7,055 | 🐛 20 | 🌐 JavaScript | 📅 2026-11-10
 
 Calculate the real cost to run your JS app or lib to keep good performance. Show error in pull request if the cost exceeds the limit.
 
-## [Css Doodle](https://github.com/css-doodle/css-doodle) ⭐ 6,085 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30
+## [Css Doodle](https://github.com/css-doodle/css-doodle) ⭐ 6,085 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01
 
 A web component for visual art and creative coding
 
-## [Cookieconsent](https://github.com/orestbida/cookieconsent) ⭐ 5,786 | 🐛 39 | 🌐 JavaScript | 📅 2026-11-22
+## [Cookieconsent](https://github.com/orestbida/cookieconsent) ⭐ 5,789 | 🐛 39 | 🌐 JavaScript | 📅 2026-11-22
 
 :cookie: Simple cross-browser cookie-consent plugin written in vanilla js
 
@@ -656,11 +656,11 @@ VS Code extension that allows you to record and play back guided tours of codeba
 
 Tourist Guide into your React Components
 
-## [Middy](https://github.com/middyjs/middy) ⭐ 3,906 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-27
+## [Middy](https://github.com/middyjs/middy) ⭐ 3,907 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-27
 
 🛵 The stylish Node.js middleware engine for AWS Lambda 🛵
 
-## [Fast Json Stringify](https://github.com/fastify/fast-json-stringify) ⭐ 3,710 | 🐛 33 | 🌐 JavaScript | 📅 2026-11-29
+## [Fast Json Stringify](https://github.com/fastify/fast-json-stringify) ⭐ 3,710 | 🐛 34 | 🌐 JavaScript | 📅 2026-12-01
 
 2x faster than JSON.stringify()
 
@@ -668,7 +668,7 @@ Tourist Guide into your React Components
 
 👻 Use your text editor to write in your browser. Everything you type in the editor will be instantly updated in the browser (and vice versa).
 
-## [Flyde](https://github.com/flydelabs/flyde) ⭐ 3,506 | 🐛 71 | 🌐 TypeScript | 📅 2025-07-27
+## [Flyde](https://github.com/flydelabs/flyde) ⭐ 3,506 | 🐛 72 | 🌐 TypeScript | 📅 2025-07-27
 
 Open-source Visual programming for backend logic that integrates with existing codebases. Flyde bridges the gap between technical and non-technical team members. Product managers, designers, and backend developers can collaborate on the same visual flows.
 
@@ -678,7 +678,7 @@ A new framework for creating desktop apps from websites, using system installed 
 
 ## [Json U](https://github.com/loggerhead/json4u) ⭐ 3,221 | 🐛 8 | 🌐 TypeScript | 📅 2026-07-28
 
-## [Lowdefy](https://github.com/lowdefy/lowdefy) ⭐ 3,023 | 🐛 20 | 🌐 JavaScript | 📅 2026-11-30
+## [Lowdefy](https://github.com/lowdefy/lowdefy) ⭐ 3,023 | 🐛 20 | 🌐 JavaScript | 📅 2026-12-01
 
 The config web stack for business apps - build internal tools, client portals, web apps, admin panels, dashboards, web sites, and CRUD apps with YAML or JSON.
 
@@ -690,89 +690,89 @@ Serialize JavaScript to a superset of JSON that includes regular expressions and
 
 🚀 Private first self-hosted no code database & BaaS.
 
-## [Nocodb](https://github.com/nocodb/nocodb) ⭐ 65,661 | 🐛 215 | 🌐 TypeScript | 📅 2026-11-30
+## [Nocodb](https://github.com/nocodb/nocodb) ⭐ 65,667 | 🐛 202 | 🌐 TypeScript | 📅 2026-12-01
 
 🔥 🔥 🔥 Open Source Airtable Alternative
 
-## [Payload](https://github.com/payloadcms/payload) ⭐ 46,064 | 🐛 1,797 | 🌐 TypeScript | 📅 2026-11-30
+## [Payload](https://github.com/payloadcms/payload) ⭐ 46,084 | 🐛 1,829 | 🌐 TypeScript | 📅 2026-12-01
 
 Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications.
 
-## [Bruno](https://github.com/usebruno/bruno) ⭐ 48,658 | 🐛 2,019 | 🌐 JavaScript | 📅 2026-11-30
+## [Bruno](https://github.com/usebruno/bruno) ⭐ 48,689 | 🐛 2,011 | 🌐 JavaScript | 📅 2026-12-01
 
 Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
 
-## [Appsmith](https://github.com/appsmithorg/appsmith) ⭐ 41,329 | 🐛 4,494 | 🌐 TypeScript | 📅 2026-11-30
+## [Appsmith](https://github.com/appsmithorg/appsmith) ⭐ 41,335 | 🐛 4,499 | 🌐 TypeScript | 📅 2026-12-01
 
 Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.
 
-## [Dokploy](https://github.com/Dokploy/dokploy) ⭐ 38,798 | 🐛 818 | 🌐 TypeScript | 📅 2026-11-30
+## [Dokploy](https://github.com/Dokploy/dokploy) ⭐ 38,822 | 🐛 816 | 🌐 TypeScript | 📅 2026-12-01
 
 Open Source Alternative to Vercel, Netlify and Heroku.
 
 ## [Void](https://github.com/voideditor/void) ⚠️ Archived
 
-## [Infisical](https://github.com/Infisical/infisical) ⭐ 30,907 | 🐛 896 | 🌐 TypeScript | 📅 2026-11-30
+## [Infisical](https://github.com/Infisical/infisical) ⭐ 30,936 | 🐛 896 | 🌐 TypeScript | 📅 2026-12-01
 
 Infisical is the open-source platform for secrets, certificates, and privileged access management.
 
-## [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) ⭐ 23,944 | 🐛 1,255 | 🌐 TypeScript | 📅 2026-11-30
+## [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) ⭐ 23,949 | 🐛 1,250 | 🌐 TypeScript | 📅 2026-12-01
 
 Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and more. Linux, MacOS, and Windows.
 
-## [Scalar](https://github.com/scalar/scalar) ⭐ 16,479 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-30
+## [Scalar](https://github.com/scalar/scalar) ⭐ 16,483 | 🐛 34 | 🌐 TypeScript | 📅 2026-12-01
 
 Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern Rest API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support
 
-## [Easy Dataset](https://github.com/ConardLi/easy-dataset) ⭐ 15,148 | 🐛 143 | 🌐 JavaScript | 📅 2026-05-01
+## [Easy Dataset](https://github.com/ConardLi/easy-dataset) ⭐ 15,157 | 🐛 143 | 🌐 JavaScript | 📅 2026-05-01
 
 A powerful tool for creating fine-tuning datasets for LLM
 
-## [Logto](https://github.com/logto-io/logto) ⭐ 15,008 | 🐛 113 | 🌐 TypeScript | 📅 2026-11-30
+## [Logto](https://github.com/logto-io/logto) ⭐ 15,010 | 🐛 116 | 🌐 TypeScript | 📅 2026-12-01
 
 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.
 
-## [Hyperdx](https://github.com/hyperdxio/hyperdx) ⭐ 10,089 | 🐛 280 | 🌐 TypeScript | 📅 2026-11-30
+## [Hyperdx](https://github.com/hyperdxio/hyperdx) ⭐ 10,094 | 🐛 278 | 🌐 TypeScript | 📅 2026-12-01
 
 Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.
 
-## [Virtual](https://github.com/TanStack/virtual) ⭐ 7,215 | 🐛 94 | 🌐 TypeScript | 📅 2026-11-30
+## [Virtual](https://github.com/TanStack/virtual) ⭐ 7,216 | 🐛 103 | 🌐 TypeScript | 📅 2026-12-01
 
 🤖 Headless UI for Virtualizing Large Element Lists in JS/TS, React, Solid, Vue and Svelte
 
-## [Ts Morph](https://github.com/dsherret/ts-morph) ⭐ 6,237 | 🐛 289 | 🌐 TypeScript | 📅 2026-11-22
+## [Ts Morph](https://github.com/dsherret/ts-morph) ⭐ 6,237 | 🐛 290 | 🌐 TypeScript | 📅 2026-11-22
 
 TypeScript Compiler API wrapper for static analysis and programmatic code changes.
 
-## [Evidence](https://github.com/evidence-dev/evidence) ⭐ 7,155 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-29
+## [Evidence](https://github.com/evidence-dev/evidence) ⭐ 7,158 | 🐛 45 | 🌐 TypeScript | 📅 2026-12-01
 
 Business intelligence as code: build fast, interactive data visualizations in SQL and markdown
 
-## [Opentype Js](https://github.com/opentypejs/opentype.js) ⭐ 5,053 | 🐛 212 | 🌐 JavaScript | 📅 2026-08-08
+## [Opentype Js](https://github.com/opentypejs/opentype.js) ⭐ 5,057 | 🐛 212 | 🌐 JavaScript | 📅 2026-08-08
 
 Read and write OpenType fonts using JavaScript.
 
-## [I Still Dont Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) ⭐ 4,286 | 🐛 15,854 | 🌐 JavaScript | 📅 2026-11-30
+## [I Still Dont Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) ⭐ 4,287 | 🐛 15,878 | 🌐 JavaScript | 📅 2026-12-01
 
 Debloated fork of the extension "I don't care about cookies"
 
-## [Tsoa](https://github.com/lukeautry/tsoa) ⭐ 3,974 | 🐛 112 | 🌐 TypeScript | 📅 2026-11-17
+## [Tsoa](https://github.com/lukeautry/tsoa) ⭐ 3,974 | 🐛 113 | 🌐 TypeScript | 📅 2026-12-01
 
 Build OpenAPI-compliant REST APIs using TypeScript and Node
 
-## [Pollinations](https://github.com/pollinations/pollinations) ⭐ 5,343 | 🐛 891 | 🌐 TypeScript | 📅 2026-11-30
+## [Pollinations](https://github.com/pollinations/pollinations) ⭐ 5,348 | 🐛 975 | 🌐 TypeScript | 📅 2026-12-01
 
 Your Friendly Open-Source Gen-AI Platform
 
-## [Mono](https://github.com/rocicorp/mono) ⭐ 3,452 | 🐛 167 | 🌐 TypeScript | 📅 2026-11-26
+## [Mono](https://github.com/rocicorp/mono) ⭐ 3,453 | 🐛 167 | 🌐 TypeScript | 📅 2026-12-01
 
 99% of Queries in Zero Milliseconds
 
-## [Awesome Sites](https://github.com/ezshine/AwesomeSites) ⭐ 2,019 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-10
+## [Awesome Sites](https://github.com/ezshine/AwesomeSites) ⭐ 2,020 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-10
 
 every websites have been tested and fixed, all can be running in localhost. After clone the repository enter the website's folder, simply start a local HTTP server such as live-server to run the website offline.
 
-## [Eslint Plugin React You Might Not Need An Effect](https://github.com/NickvanDyke/eslint-plugin-react-you-might-not-need-an-effect) ⭐ 1,935 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27
+## [Eslint Plugin React You Might Not Need An Effect](https://github.com/NickvanDyke/eslint-plugin-react-you-might-not-need-an-effect) ⭐ 1,935 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01
 
 Catch unnecessary React useEffect hooks to make your code simpler, faster, and safer.
 
@@ -780,7 +780,7 @@ Catch unnecessary React useEffect hooks to make your code simpler, faster, and s
 
 ⚠️ hack into react internals
 
-## [Eslint Plugin Security](https://github.com/eslint-community/eslint-plugin-security) ⭐ 2,381 | 🐛 24 | 🌐 JavaScript | 📅 2026-10-30
+## [Eslint Plugin Security](https://github.com/eslint-community/eslint-plugin-security) ⭐ 2,381 | 🐛 23 | 🌐 JavaScript | 📅 2026-10-30
 
 ESLint rules for Node Security
 
@@ -792,15 +792,15 @@ ESLint rules for Node Security
 
 A tool set for CSS including fast detailed parser, walker, generator and lexer based on W3C specs and browser implementations
 
-## [Start Server And Test](https://github.com/bahmutov/start-server-and-test) ⭐ 1,586 | 🐛 34 | 🌐 JavaScript | 📅 2026-11-30
+## [Start Server And Test](https://github.com/bahmutov/start-server-and-test) ⭐ 1,586 | 🐛 35 | 🌐 JavaScript | 📅 2026-12-01
 
 Starts server, waits for URL, then runs test command; when the tests end, shuts down server
 
-## [Eslint Plugin Jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) ⭐ 1,237 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-30
+## [Eslint Plugin Jsdoc](https://github.com/gajus/eslint-plugin-jsdoc) ⭐ 1,237 | 🐛 19 | 🌐 JavaScript | 📅 2026-12-01
 
 JSDoc specific linting rules for ESLint.
 
-## [Putout](https://github.com/coderaiser/putout) ⭐ 804 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29
+## [Putout](https://github.com/coderaiser/putout) ⭐ 804 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30
 
 🐊  Pluggable and configurable JavaScript Linter, code transformer and formatter, drop-in ESLint superpower replacement 💪 with built-in support for js, jsx, typescript, markdown, yaml and json. Write declarative codemods in a simplest possible way 😏
 
@@ -812,7 +812,7 @@ A fast Javascript string diff
 
 The most comprehensive ES code style guide.
 
-## [Proxy Scraper](https://github.com/sunny9577/proxy-scraper) ⭐ 601 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-30
+## [Proxy Scraper](https://github.com/sunny9577/proxy-scraper) ⭐ 601 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01
 
 ⭐️ A proxy scraper made using Protractor | Proxy list Updates every three hour 🔥
 
@@ -836,7 +836,7 @@ An always up-to-date list of the top 100 HTTP user-agents most used over the Int
 
 📁  Directory structure linter for Front-End projects
 
-## [Skott](https://github.com/antoine-coulon/skott) ⭐ 879 | 🐛 23 | 🌐 TypeScript | 📅 2026-09-11
+## [Skott](https://github.com/antoine-coulon/skott) ⭐ 880 | 🐛 23 | 🌐 TypeScript | 📅 2026-09-11
 
 All-in-one devtool to automatically analyze, search and visualize project modules and dependencies from JavaScript, TypeScript (JSX/TSX) and Node.js (ES6, CommonJS)
 
@@ -844,7 +844,7 @@ All-in-one devtool to automatically analyze, search and visualize project module
 
 Automatic normalization and data updates for data fetching libraries (react-query, vue-query, trpc, swr, rtk-query and more)
 
-## [Light My Request](https://github.com/fastify/light-my-request) ⭐ 422 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-18
+## [Light My Request](https://github.com/fastify/light-my-request) ⭐ 422 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01
 
 Fake HTTP injection library
 
@@ -866,7 +866,7 @@ Cross-browser web performance testing agent
 
 CSS variables autocomplete for vscode
 
-## [Editor](https://github.com/portabletext/editor) ⭐ 290 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-30
+## [Editor](https://github.com/portabletext/editor) ⭐ 290 | 🐛 27 | 🌐 TypeScript | 📅 2026-12-01
 
 The Standalone Portable Text Editor
 
@@ -878,11 +878,11 @@ A collection of Github Actions that simplify and standardize common CI/CD workfl
 
 Quickly integrate face, hand, and/or pose tracking to your frontend projects in a snap ✨👌
 
-## [Eslint Plugin Total Functions](https://github.com/danielnixon/eslint-plugin-total-functions) ⭐ 92 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-25
+## [Eslint Plugin Total Functions](https://github.com/danielnixon/eslint-plugin-total-functions) ⭐ 92 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-30
 
 An ESLint plugin to enforce the use of total functions (and prevent the use of partial functions) in TypeScript.
 
-## [Eslint Plugin Json Schema Validator](https://github.com/ota-meshi/eslint-plugin-json-schema-validator) ⭐ 97 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-30
+## [Eslint Plugin Json Schema Validator](https://github.com/ota-meshi/eslint-plugin-json-schema-validator) ⭐ 97 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-30
 
 ESLint plugin that validates data using JSON Schema Validator.
 
@@ -898,35 +898,35 @@ TypeScript Iteration Tools Library
 
 # 112 Other libraries and resources
 
-## [Howtheysre](https://github.com/upgundecha/howtheysre) ⭐ 9,851 | 🐛 13 | 🌐 JavaScript | 📅 2026-09-30
+## [Howtheysre](https://github.com/upgundecha/howtheysre) ⭐ 9,854 | 🐛 13 | 🌐 JavaScript | 📅 2026-09-30
 
 A curated collection of publicly available resources on how technology and tech-savvy organizations around the world practice Site Reliability Engineering (SRE)
 
-## [Omi](https://github.com/Tencent/omi) ⭐ 13,285 | 🐛 72 | 🌐 TypeScript | 📅 2026-11-29
+## [Omi](https://github.com/Tencent/omi) ⭐ 13,285 | 🐛 75 | 🌐 TypeScript | 📅 2026-11-29
 
 Web Components Framework - Web组件框架
 
-## [Mind Expanding Books](https://github.com/hackerkid/Mind-Expanding-Books) ⭐ 14,631 | 🐛 32 | 🌐 JavaScript | 📅 2024-11-09
+## [Mind Expanding Books](https://github.com/hackerkid/Mind-Expanding-Books) ⭐ 14,634 | 🐛 32 | 🌐 JavaScript | 📅 2024-11-09
 
 :books: Find your next book to read!
 
-## [Type Chat](https://github.com/microsoft/TypeChat) ⭐ 8,694 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-29
+## [Type Chat](https://github.com/microsoft/TypeChat) ⭐ 8,696 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-30
 
 TypeChat is a library that makes it easy to build natural language interfaces using types.
 
-## [Whodb](https://github.com/clidey/whodb) ⭐ 5,074 | 🐛 26 | 🌐 Go | 📅 2026-11-30
+## [Whodb](https://github.com/clidey/whodb) ⭐ 5,073 | 🐛 26 | 🌐 Go | 📅 2026-12-01
 
 A lightweight next-gen data explorer - Postgres, MySQL, SQLite, MongoDB, Redis, MariaDB, Elastic Search, and Clickhouse with Chat interface
 
-## [Autobase](https://github.com/vitabaks/autobase) ⭐ 4,451 | 🐛 25 | 🌐 Jinja | 📅 2026-11-30
+## [Autobase](https://github.com/vitabaks/autobase) ⭐ 4,452 | 🐛 25 | 🌐 Jinja | 📅 2026-12-01
 
 Automated database platform for PostgreSQL® - Your own DBaaS.
 
-## [Mattermost](https://github.com/mattermost/mattermost) ⭐ 39,744 | 🐛 1,178 | 🌐 TypeScript | 📅 2026-11-30
+## [Mattermost](https://github.com/mattermost/mattermost) ⭐ 39,765 | 🐛 1,184 | 🌐 TypeScript | 📅 2026-12-01
 
 Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..
 
-## [Responsively App](https://github.com/responsively-org/responsively-app) ⭐ 25,600 | 🐛 329 | 🌐 TypeScript | 📅 2026-11-23
+## [Responsively App](https://github.com/responsively-org/responsively-app) ⭐ 25,603 | 🐛 328 | 🌐 TypeScript | 📅 2026-11-23
 
 A modified web browser that helps in responsive web development. A web developer's must have dev-tool.
 
@@ -934,35 +934,35 @@ A modified web browser that helps in responsive web development. A web developer
 
 ECMAScript proposal for type syntax that is erased - Stage 1
 
-## [Front End Checklist](https://github.com/thedaviddias/Front-End-Checklist) ⭐ 74,890 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+## [Front End Checklist](https://github.com/thedaviddias/Front-End-Checklist) ⭐ 74,904 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 🗂 The perfect Front-End Checklist for modern websites and meticulous developers
 
-## [Professional Programming](https://github.com/charlax/professional-programming) ⭐ 51,712 | 🐛 5 | 🌐 Python | 📅 2026-11-25
+## [Professional Programming](https://github.com/charlax/professional-programming) ⭐ 51,715 | 🐛 6 | 🌐 Python | 📅 2026-11-25
 
 A collection of learning resources for curious software engineers
 
-## [Spacedrive](https://github.com/spacedriveapp/spacedrive) ⭐ 39,645 | 🐛 72 | 🌐 Rust | 📅 2026-11-30
+## [Spacedrive](https://github.com/spacedriveapp/spacedrive) ⭐ 39,658 | 🐛 70 | 🌐 Rust | 📅 2026-12-01
 
 Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.
 
-## [Front End Performance Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist) ⭐ 17,395 | 🐛 1 | 📅 2026-10-13
+## [Front End Performance Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist) ⭐ 17,395 | 🐛 2 | 📅 2026-12-01
 
 🎮 The only Front-End Performance Checklist that runs faster than the others
 
-## [Static Analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,935 | 🐛 0 | 🌐 Rust | 📅 2026-11-30
+## [Static Analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,937 | 🐛 0 | 🌐 Rust | 📅 2026-11-30
 
 ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.
 
-## [Stack On A Budget](https://github.com/255kb/stack-on-a-budget) ⭐ 12,498 | 🐛 1 | 📅 2026-11-28
+## [Stack On A Budget](https://github.com/255kb/stack-on-a-budget) ⭐ 12,498 | 🐛 0 | 📅 2026-11-30
 
 A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool. <https://mockoon.com>
 
-## [Mid Journey Styles And Keywords Reference](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference) ⭐ 12,329 | 🐛 1 | 📅 2025-04-11
+## [Mid Journey Styles And Keywords Reference](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference) ⭐ 12,330 | 🐛 1 | 📅 2025-04-11
 
 A reference containing Styles and Keywords that you can use with MidJourney AI. There are also pages showing resolution comparison, image weights, and much more!
 
-## [Post Mortems](https://github.com/danluu/post-mortems) ⭐ 12,768 | 🐛 11 | 📅 2026-08-31
+## [Post Mortems](https://github.com/danluu/post-mortems) ⭐ 12,777 | 🐛 12 | 📅 2026-08-31
 
 A collection of postmortems. Sorry for the delay in merging PRs!
 
@@ -970,15 +970,15 @@ A collection of postmortems. Sorry for the delay in merging PRs!
 
 Pointers to useful, well-written, and otherwise beautiful documentation.
 
-## [Top Javascript Interview Questions](https://github.com/greatfrontend/top-javascript-interview-questions) ⭐ 10,170 | 🐛 0 | 🌐 MDX | 📅 2026-11-01
+## [Top Javascript Interview Questions](https://github.com/greatfrontend/top-javascript-interview-questions) ⭐ 10,171 | 🐛 0 | 🌐 MDX | 📅 2026-11-01
 
 Top JavaScript interview questions and answers for Front End Engineers in 2025
 
-## [Dev Sec Ops](https://github.com/sottlmarek/DevSecOps) ⭐ 6,976 | 🐛 49 | 📅 2026-08-12
+## [Dev Sec Ops](https://github.com/sottlmarek/DevSecOps) ⭐ 6,977 | 🐛 49 | 📅 2026-08-12
 
 Ultimate DevSecOps library
 
-## [Portfolio Ideas](https://github.com/Evavic44/portfolio-ideas) ⭐ 6,436 | 🐛 26 | 🌐 Markdown | 📅 2026-08-02
+## [Portfolio Ideas](https://github.com/Evavic44/portfolio-ideas) ⭐ 6,441 | 🐛 26 | 🌐 Markdown | 📅 2026-08-02
 
 A curation of awesome portfolio website ideas for developers and designers to draw inspiration from. Raise a pull request to add more. 💜
 
@@ -986,7 +986,7 @@ A curation of awesome portfolio website ideas for developers and designers to dr
 
 📜 A collective list of public GraphQL APIs
 
-## [Backend Cheats](https://github.com/cheatsnake/backend-cheats) ⭐ 5,297 | 🐛 4 | 📅 2025-02-02
+## [Backend Cheats](https://github.com/cheatsnake/backend-cheats) ⭐ 5,299 | 🐛 4 | 📅 2025-02-02
 
 📃 White paper for Backend developers
 
@@ -998,7 +998,7 @@ The largest Node.js CLI Apps best practices list ✨
 
 Categorized overview of programming principles & design patterns
 
-## [System Design](https://github.com/ByteByteGoHq/system-design-101) ⭐ 91,470 | 🐛 71 | 📅 2025-04-04
+## [System Design](https://github.com/ByteByteGoHq/system-design-101) ⭐ 91,498 | 🐛 71 | 📅 2025-04-04
 
 Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.
 
@@ -1006,35 +1006,35 @@ Explain complex systems using visuals and simple terms. Help you prepare for sys
 
 A curated list of free courses with certifications. Also available at <https://free-certifications.com/>
 
-## [Linkedin Skill Assessments Quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes) ⭐ 28,892 | 🐛 20 | 🌐 Python | 📅 2026-11-25
+## [Linkedin Skill Assessments Quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes) ⭐ 28,895 | 🐛 20 | 🌐 Python | 📅 2026-11-25
 
 Full reference of LinkedIn answers 2024 for skill assessments (aws-lambda, rest-api, javascript, react, git, html, jquery, mongodb, java, Go, python, machine-learning, power-point) linkedin excel test lösungen, linkedin machine learning test LinkedIn test questions and answers
 
-## [Mise](https://github.com/jdx/mise) ⭐ 36,656 | 🐛 10 | 🌐 Rust | 📅 2026-11-30
+## [Mise](https://github.com/jdx/mise) ⭐ 36,709 | 🐛 11 | 🌐 Rust | 📅 2026-12-01
 
 dev tools, env vars, task runner
 
-## [Maple Font](https://github.com/subframe7536/maple-font) ⭐ 29,963 | 🐛 20 | 🌐 Python | 📅 2026-11-26
+## [Maple Font](https://github.com/subframe7536/maple-font) ⭐ 29,994 | 🐛 20 | 🌐 Python | 📅 2026-11-26
 
 Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项
 
-## [Swarm](https://github.com/openai/swarm) ⭐ 22,187 | 🐛 40 | 🌐 Python | 📅 2026-04-15
+## [Swarm](https://github.com/openai/swarm) ⭐ 22,193 | 🐛 41 | 🌐 Python | 📅 2026-04-15
 
 Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.
 
-## [Magicui](https://github.com/magicuidesign/magicui) ⭐ 23,694 | 🐛 6 | 🌐 MDX | 📅 2026-11-27
+## [Magicui](https://github.com/magicuidesign/magicui) ⭐ 23,778 | 🐛 12 | 🌐 MDX | 📅 2026-12-01
 
 UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.
 
-## [Self Hosting Guide](https://github.com/mikeroyal/Self-Hosting-Guide) ⭐ 23,696 | 🐛 75 | 🌐 Dockerfile | 📅 2025-06-27
+## [Self Hosting Guide](https://github.com/mikeroyal/Self-Hosting-Guide) ⭐ 23,703 | 🐛 75 | 🌐 Dockerfile | 📅 2025-06-27
 
 Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.
 
-## [Monaspace](https://github.com/githubnext/monaspace) ⭐ 19,867 | 🐛 69 | 🌐 Shell | 📅 2026-03-27
+## [Monaspace](https://github.com/githubnext/monaspace) ⭐ 19,868 | 🐛 70 | 🌐 Shell | 📅 2026-03-27
 
 An innovative superfamily of fonts for code
 
-## [Asciinema](https://github.com/asciinema/asciinema) ⭐ 17,996 | 🐛 13 | 🌐 Rust | 📅 2026-11-27
+## [Asciinema](https://github.com/asciinema/asciinema) ⭐ 17,999 | 🐛 13 | 🌐 Rust | 📅 2026-11-27
 
 Terminal session recorder, streamer and player 📹
 
@@ -1042,43 +1042,43 @@ Terminal session recorder, streamer and player 📹
 
 A very simple framework for state-of-the-art Natural Language Processing (NLP)
 
-## [Open Clip](https://github.com/mlfoundations/open_clip) ⭐ 14,299 | 🐛 32 | 🌐 Python | 📅 2026-11-30
+## [Open Clip](https://github.com/mlfoundations/open_clip) ⭐ 14,302 | 🐛 25 | 🌐 Python | 📅 2026-12-01
 
 An open source implementation of CLIP.
 
-## [Casdoor](https://github.com/casdoor/casdoor) ⭐ 14,991 | 🐛 94 | 🌐 Go | 📅 2026-11-30
+## [Casdoor](https://github.com/casdoor/casdoor) ⭐ 15,000 | 🐛 92 | 🌐 Go | 📅 2026-12-01
 
 An open-source UI-first Identity and Access Management (IAM) / Single-Sign-On (SSO) platform with web UI supporting OAuth 2.0, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, RADIUS, Google Workspace, Active Directory and Kerberos
 
-## [Pocket Flow Tutorial Codebase Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) ⭐ 12,776 | 🐛 77 | 🌐 Python | 📅 2026-05-31
+## [Pocket Flow Tutorial Codebase Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) ⭐ 12,777 | 🐛 77 | 🌐 Python | 📅 2026-05-31
 
 Pocket Flow: Codebase to Tutorial
 
-## [Cognitive Load](https://github.com/zakirullin/cognitive-load) ⭐ 12,558 | 🐛 22 | 📅 2026-10-26
+## [Cognitive Load](https://github.com/zakirullin/cognitive-load) ⭐ 12,559 | 🐛 22 | 📅 2026-10-26
 
 🧠 Cognitive load is what matters
 
-## [Project Ideas And Resources](https://github.com/The-Cool-Coders/Project-Ideas-And-Resources) ⭐ 17,348 | 🐛 43 | 📅 2026-10-16
+## [Project Ideas And Resources](https://github.com/The-Cool-Coders/Project-Ideas-And-Resources) ⭐ 17,355 | 🐛 43 | 📅 2026-10-16
 
 A Collection of application ideas that can be used to improve your coding skills ❤.
 
-## [Browser](https://github.com/lightpanda-io/browser) ⭐ 42,769 | 🐛 101 | 🌐 Zig | 📅 2026-11-30
+## [Browser](https://github.com/lightpanda-io/browser) ⭐ 42,814 | 🐛 104 | 🌐 Zig | 📅 2026-12-01
 
 Lightpanda: the headless browser designed for AI and automation
 
-## [Lucia](https://github.com/lucia-auth/lucia) ⭐ 10,439 | 🐛 24 | 🌐 TypeScript | 📅 2026-08-08
+## [Lucia](https://github.com/lucia-auth/lucia) ⭐ 10,440 | 🐛 24 | 🌐 TypeScript | 📅 2026-08-08
 
 Authentication, simple and clean
 
-## [Ai Collection](https://github.com/ai-collection/ai-collection) ⭐ 9,298 | 🐛 31 | 📅 2026-11-27
+## [Ai Collection](https://github.com/ai-collection/ai-collection) ⭐ 9,300 | 🐛 31 | 📅 2026-11-27
 
 The Generative AI Landscape - A Collection of Awesome Generative AI Applications
 
-## [Llrt](https://github.com/awslabs/llrt) ⭐ 8,860 | 🐛 45 | 🌐 Rust | 📅 2026-11-30
+## [Llrt](https://github.com/awslabs/llrt) ⭐ 8,861 | 🐛 45 | 🌐 Rust | 📅 2026-12-01
 
 LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime designed to address the growing demand for fast and efficient Serverless applications.
 
-## [Icones](https://github.com/antfu-collective/icones) ⭐ 7,520 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+## [Icones](https://github.com/antfu-collective/icones) ⭐ 7,517 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
 
 ⚡️ Icon Explorer with Instant searching, powered by Iconify
 
@@ -1086,7 +1086,7 @@ LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime de
 
 A web interface for chatting with Alpaca through llama.cpp. Fully dockerized, with an easy to use API.
 
-## [Clipboard](https://github.com/Slackadays/Clipboard) ⭐ 5,951 | 🐛 27 | 🌐 C++ | 📅 2026-05-06
+## [Clipboard](https://github.com/Slackadays/Clipboard) ⭐ 5,953 | 🐛 27 | 🌐 C++ | 📅 2026-05-06
 
 😎🏖️🐬 Your new, 𝙧𝙞𝙙𝙤𝙣𝙠𝙪𝙡𝙞𝙘𝙞𝙤𝙪𝙨𝙡𝙮 smart clipboard manager
 
@@ -1094,15 +1094,15 @@ A web interface for chatting with Alpaca through llama.cpp. Fully dockerized, wi
 
 Make a cascading timeline from markdown-like text. Supports simple American/European date styles, ISO8601, images, links, locations, and more.
 
-## [Faang Coding Interview Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) ⭐ 6,180 | 🐛 4 | 📅 2026-11-01
+## [Faang Coding Interview Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) ⭐ 6,183 | 🐛 4 | 📅 2026-11-01
 
 A curated List of Coding Questions Asked in FAANG Interviews
 
-## [Devpush](https://github.com/hunvreus/devpush) ⭐ 4,834 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-02
+## [Devpush](https://github.com/hunvreus/devpush) ⭐ 4,835 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-02
 
 Like Vercel, but open source and for all languages.
 
-## [Geist Font](https://github.com/vercel/geist-font) ⭐ 3,800 | 🐛 56 | 🌐 HTML | 📅 2026-11-06
+## [Geist Font](https://github.com/vercel/geist-font) ⭐ 3,807 | 🐛 56 | 🌐 HTML | 📅 2026-11-06
 
 ## [Node Modules Inspector](https://github.com/antfu/node-modules-inspector) ⭐ 2,975 | 🐛 29 | 🌐 TypeScript | 📅 2026-09-16
 
@@ -1112,31 +1112,31 @@ Interactive UI for local node modules inspection
 
 ECMAScript proposal for the Record and Tuple value types. | Stage 2: it will change!
 
-## [System Design Primer](https://github.com/donnemartin/system-design-primer) ⭐ 379,816 | 🐛 647 | 🌐 Python | 📅 2026-09-15
+## [System Design Primer](https://github.com/donnemartin/system-design-primer) ⭐ 379,959 | 🐛 648 | 🌐 Python | 📅 2026-09-15
 
 Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
 
-## [The Art Of Command Line](https://github.com/jlevy/the-art-of-command-line) ⭐ 162,861 | 🐛 256 | 📅 2024-06-25
+## [The Art Of Command Line](https://github.com/jlevy/the-art-of-command-line) ⭐ 162,874 | 🐛 258 | 📅 2024-06-25
 
 Master the command line, in one page
 
-## [Stable Diffusion Webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ⭐ 165,410 | 🐛 2,511 | 🌐 Python | 📅 2026-03-02
+## [Stable Diffusion Webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ⭐ 165,417 | 🐛 2,511 | 🌐 Python | 📅 2026-03-02
 
 Stable Diffusion web UI
 
-## [Transformers](https://github.com/huggingface/transformers) ⭐ 169,424 | 🐛 1,241 | 🌐 Python | 📅 2026-11-30
+## [Transformers](https://github.com/huggingface/transformers) ⭐ 169,485 | 🐛 1,234 | 🌐 Python | 📅 2026-12-01
 
 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
 
-## [Tauri](https://github.com/tauri-apps/tauri) ⭐ 113,323 | 🐛 1,475 | 🌐 Rust | 📅 2026-11-30
+## [Tauri](https://github.com/tauri-apps/tauri) ⭐ 113,395 | 🐛 1,483 | 🌐 Rust | 📅 2026-12-01
 
 Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
 
-## [Markitdown](https://github.com/microsoft/markitdown) ⭐ 199,088 | 🐛 847 | 🌐 Python | 📅 2026-11-07
+## [Markitdown](https://github.com/microsoft/markitdown) ⭐ 199,309 | 🐛 853 | 🌐 Python | 📅 2026-12-01
 
 Python tool for converting files and office documents to Markdown.
 
-## [Act](https://github.com/nektos/act) ⭐ 72,836 | 🐛 306 | 🌐 Go | 📅 2026-11-27
+## [Act](https://github.com/nektos/act) ⭐ 72,852 | 🐛 306 | 🌐 Go | 📅 2026-12-01
 
 Run your GitHub Actions locally 🚀
 
@@ -1144,39 +1144,39 @@ Run your GitHub Actions locally 🚀
 
 💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline
 
-## [Open Interpreter](https://github.com/openinterpreter/open-interpreter) ⭐ 69,009 | 🐛 32 | 🌐 Rust | 📅 2026-11-28
+## [Open Interpreter](https://github.com/openinterpreter/open-interpreter) ⭐ 69,014 | 🐛 32 | 🌐 Rust | 📅 2026-12-01
 
 A natural language interface for computers
 
-## [Fooocus](https://github.com/lllyasviel/Fooocus) ⭐ 54,005 | 🐛 315 | 🌐 Python | 📅 2025-12-01
+## [Fooocus](https://github.com/lllyasviel/Fooocus) ⭐ 54,015 | 🐛 316 | 🌐 Python | 📅 2025-12-01
 
 Focus on prompting and generating
 
-## [Polars](https://github.com/pola-rs/polars) ⭐ 40,594 | 🐛 2,879 | 🌐 Rust | 📅 2026-11-30
+## [Polars](https://github.com/pola-rs/polars) ⭐ 40,631 | 🐛 2,896 | 🌐 Rust | 📅 2026-12-01
 
 Extremely fast Query Engine for DataFrames, written in Rust
 
-## [Marker](https://github.com/datalab-to/marker) ⭐ 41,130 | 🐛 90 | 🌐 Python | 📅 2026-11-28
+## [Marker](https://github.com/datalab-to/marker) ⭐ 41,147 | 🐛 92 | 🌐 Python | 📅 2026-12-01
 
 Convert PDF to markdown + JSON quickly with high accuracy
 
-## [Delta](https://github.com/dandavison/delta) ⭐ 32,942 | 🐛 502 | 🌐 Rust | 📅 2026-11-30
+## [Delta](https://github.com/dandavison/delta) ⭐ 32,974 | 🐛 495 | 🌐 Rust | 📅 2026-11-30
 
 A syntax-highlighting pager for git, diff, grep, and blame output
 
-## [Hacker Laws](https://github.com/dwmkerr/hacker-laws) ⭐ 27,720 | 🐛 160 | 🌐 HTML | 📅 2026-11-25
+## [Hacker Laws](https://github.com/dwmkerr/hacker-laws) ⭐ 27,791 | 🐛 160 | 🌐 HTML | 📅 2026-11-25
 
 🧠 Laws, Theories, Principles and Patterns for developers and technologists.
 
-## [Pydantic](https://github.com/pydantic/pydantic) ⭐ 29,746 | 🐛 656 | 🌐 Python | 📅 2026-11-29
+## [Pydantic](https://github.com/pydantic/pydantic) ⭐ 29,775 | 🐛 656 | 🌐 Python | 📅 2026-12-01
 
 Data validation using Python type hints
 
-## [Pulumi](https://github.com/pulumi/pulumi) ⭐ 25,962 | 🐛 2,528 | 🌐 Go | 📅 2026-11-30
+## [Pulumi](https://github.com/pulumi/pulumi) ⭐ 25,968 | 🐛 2,533 | 🌐 Go | 📅 2026-12-01
 
 Pulumi - Infrastructure as Code in any programming language 🚀
 
-## [Vitess](https://github.com/vitessio/vitess) ⭐ 21,438 | 🐛 1,182 | 🌐 Go | 📅 2026-11-30
+## [Vitess](https://github.com/vitessio/vitess) ⭐ 21,442 | 🐛 1,190 | 🌐 Go | 📅 2026-12-01
 
 Vitess is a database clustering system for horizontal scaling of MySQL.
 
@@ -1184,45 +1184,45 @@ Vitess is a database clustering system for horizontal scaling of MySQL.
 
 a Hassle-Free Python Experience
 
-## [Outlines](https://github.com/dottxt-ai/outlines) ⭐ 16,029 | 🐛 215 | 🌐 Python | 📅 2026-11-25
+## [Outlines](https://github.com/dottxt-ai/outlines) ⭐ 16,029 | 🐛 217 | 🌐 Python | 📅 2026-12-01
 
 Structured Outputs
 
-## [Rolldown](https://github.com/rolldown/rolldown) ⭐ 14,101 | 🐛 318 | 🌐 Rust | 📅 2026-11-30
+## [Rolldown](https://github.com/rolldown/rolldown) ⭐ 14,119 | 🐛 315 | 🌐 Rust | 📅 2026-12-01
 
 Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.
 
-## [Git Cliff](https://github.com/orhun/git-cliff) ⭐ 12,441 | 🐛 120 | 🌐 Rust | 📅 2026-11-28
+## [Git Cliff](https://github.com/orhun/git-cliff) ⭐ 12,446 | 🐛 121 | 🌐 Rust | 📅 2026-11-28
 
 A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️
 
-## [Speechbrain](https://github.com/speechbrain/speechbrain) ⭐ 11,959 | 🐛 209 | 🌐 Python | 📅 2026-11-25
+## [Speechbrain](https://github.com/speechbrain/speechbrain) ⭐ 11,959 | 🐛 212 | 🌐 Python | 📅 2026-11-25
 
 A PyTorch-based Speech Toolkit
 
-## [Modin](https://github.com/modin-project/modin) ⭐ 10,392 | 🐛 726 | 🌐 Python | 📅 2026-02-10
+## [Modin](https://github.com/modin-project/modin) ⭐ 10,390 | 🐛 726 | 🌐 Python | 📅 2026-02-10
 
 Modin: Scale your Pandas workflows by changing a single line of code
 
-## [Goose](https://github.com/pressly/goose) ⭐ 11,800 | 🐛 151 | 🌐 Go | 📅 2026-11-30
+## [Goose](https://github.com/pressly/goose) ⭐ 11,814 | 🐛 151 | 🌐 Go | 📅 2026-11-30
 
 A database migration tool. Supports SQL migrations and Go functions.
 
-## [Harper](https://github.com/Automattic/harper) ⭐ 18,060 | 🐛 1,124 | 🌐 Rust | 📅 2026-11-28
+## [Harper](https://github.com/Automattic/harper) ⭐ 18,092 | 🐛 1,134 | 🌐 Rust | 📅 2026-12-01
 
 Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
-## [Dbgate](https://github.com/dbgate/dbgate) ⭐ 7,410 | 🐛 458 | 🌐 JavaScript | 📅 2026-11-30
+## [Dbgate](https://github.com/dbgate/dbgate) ⭐ 7,409 | 🐛 458 | 🌐 JavaScript | 📅 2026-12-01
 
 Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as web application
 
-## [Typespec](https://github.com/microsoft/typespec) ⭐ 5,972 | 🐛 1,069 | 🌐 Java | 📅 2026-11-30
+## [Typespec](https://github.com/microsoft/typespec) ⭐ 5,972 | 🐛 1,067 | 🌐 Java | 📅 2026-12-01
 
 ## [Proposal Signals](https://github.com/tc39/proposal-signals) ⭐ 4,214 | 🐛 116 | 📅 2026-01-25
 
 A proposal to add signals to JavaScript.
 
-## [Sorbet](https://github.com/sorbet/sorbet) ⭐ 3,807 | 🐛 1,004 | 🌐 C++ | 📅 2026-11-30
+## [Sorbet](https://github.com/sorbet/sorbet) ⭐ 3,808 | 🐛 1,010 | 🌐 C++ | 📅 2026-12-01
 
 A fast, powerful type checker designed for Ruby
 
@@ -1238,15 +1238,15 @@ Sample database for SQL Server, Oracle, MySQL, PostgreSQL, SQLite, DB2
 
 Best practices, tools and guidelines for backend development. Code examples in TypeScript + NodeJS
 
-## [Osint Cheat Sheet](https://github.com/Jieyab89/OSINT-Cheat-sheet) ⭐ 2,342 | 🐛 8 | 🌐 HTML | 📅 2026-11-27
+## [Osint Cheat Sheet](https://github.com/Jieyab89/OSINT-Cheat-sheet) ⭐ 2,343 | 🐛 9 | 🌐 HTML | 📅 2026-11-27
 
 OSINT cheat sheet, list OSINT tools, wiki, dataset, article, book , red team OSINT for hackers and OSINT tips and OSINT branch. This repository will grow every time will research, there is a research, science and technology, tutorial. Please use it wisely.
 
-## [Free For Life](https://github.com/wdhdev/free-for-life) ⭐ 1,814 | 🐛 53 | 🌐 HTML | 📅 2026-11-04
+## [Free For Life](https://github.com/wdhdev/free-for-life) ⭐ 1,814 | 🐛 59 | 🌐 HTML | 📅 2026-11-04
 
 A huge list of great stuff you can get for free!
 
-## [Social Media Hacker List](https://github.com/MobileFirstLLC/social-media-hacker-list) ⭐ 2,403 | 🐛 9 | 🌐 Rust | 📅 2026-11-30
+## [Social Media Hacker List](https://github.com/MobileFirstLLC/social-media-hacker-list) ⭐ 2,404 | 🐛 10 | 🌐 Rust | 📅 2026-11-30
 
 Growing list of apps and tools for enhancing social media experiences.
 
@@ -1262,11 +1262,11 @@ Resources related to distributed systems, system design, microservices, scalabil
 
 The MEGA interview guide, JavaSciript, Front End, Comp Sci
 
-## [Pgbackweb](https://github.com/eduardolat/pgbackweb) ⭐ 2,658 | 🐛 102 | 🌐 Go | 📅 2026-11-14
+## [Pgbackweb](https://github.com/eduardolat/pgbackweb) ⭐ 2,658 | 🐛 104 | 🌐 Go | 📅 2026-11-14
 
 🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾
 
-## [Open Sustainable Technology](https://github.com/protontypes/open-sustainable-technology) ⭐ 2,592 | 🐛 96 | 📅 2026-11-29
+## [Open Sustainable Technology](https://github.com/protontypes/open-sustainable-technology) ⭐ 2,593 | 🐛 100 | 📅 2026-12-01
 
 A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.  <https://docs.getgrist.com/gSscJkc5Rb1R/OpenSustaintech>
 
@@ -1338,7 +1338,7 @@ Async Context for JavaScript
 
 An engine for displaying slips, the next-gen version of slides
 
-## [Trackawesomelist](https://github.com/trackawesomelist/trackawesomelist) ⭐ 710 | 🐛 19 | 📅 2026-11-30
+## [Trackawesomelist](https://github.com/trackawesomelist/trackawesomelist) ⭐ 712 | 🐛 19 | 📅 2026-12-01
 
 Track 500+ Awesome List Updates, Track it - not just star it!
 
@@ -1350,11 +1350,11 @@ Declarative API development platform. Build backend components with WASM, Typesc
 
 a community wiki for improving code quality
 
-## [Brainworkshop](https://github.com/brain-workshop/brainworkshop) ⭐ 359 | 🐛 15 | 🌐 Python | 📅 2025-04-22
+## [Brainworkshop](https://github.com/brain-workshop/brainworkshop) ⭐ 360 | 🐛 15 | 🌐 Python | 📅 2025-04-22
 
 Continued development of the popular brainworkshop game
 
-## [Public](https://github.com/dbcodeio/public) ⭐ 373 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-30
+## [Public](https://github.com/dbcodeio/public) ⭐ 373 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-01
 
 Your database. Inside VS Code.
 
@@ -1362,7 +1362,7 @@ Your database. Inside VS Code.
 
 речник с грижливо подбирани преводи на често срещани понятия от света на науката, технологиите (в това число ИТ) и математиката (STEM). приемат се предложения. прочетете по-долу как можете дас е включите.
 
-## [Inner Source Patterns](https://github.com/InnerSourceCommons/InnerSourcePatterns) ⭐ 858 | 🐛 105 | 🌐 HTML | 📅 2026-11-13
+## [Inner Source Patterns](https://github.com/InnerSourceCommons/InnerSourcePatterns) ⭐ 858 | 🐛 107 | 🌐 HTML | 📅 2026-11-13
 
 These patterns document how to apply open source principles and practices for software development within the confines of an organization - aka InnerSource.
 
@@ -1374,7 +1374,7 @@ Playwright demos and tips such as how to run in docker, how to get code coverage
 
 Weekly free datasets from global news sites
 
-## [Advent Of Code](https://github.com/alexander-lazarov/advent-of-code) ⭐ 1 | 🐛 0 | 🌐 Ruby | 📅 2025-12-12
+## [Advent Of Code](https://github.com/alexander-lazarov/advent-of-code) ⭐ 1 | 🐛 0 | 🌐 Ruby | 📅 2026-12-01
 
 Solutions to AoC problems <https://adventofcode.com>
 
@@ -1382,11 +1382,11 @@ Solutions to AoC problems <https://adventofcode.com>
 
 # 129 Useful Awesome lists
 
-## [Awesome Cto](https://github.com/kuchin/awesome-cto) ⭐ 35,814 | 🐛 13 | 📅 2026-03-02
+## [Awesome Cto](https://github.com/kuchin/awesome-cto) ⭐ 35,818 | 🐛 13 | 📅 2026-03-02
 
 A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
 
-## [Awesome System Design Resources](https://github.com/ashishps1/awesome-system-design-resources) ⭐ 43,676 | 🐛 24 | 🌐 Java | 📅 2026-11-01
+## [Awesome System Design Resources](https://github.com/ashishps1/awesome-system-design-resources) ⭐ 43,686 | 🐛 25 | 🌐 Java | 📅 2026-11-01
 
 Learn System Design concepts and prepare for interviews using free resources.
 
@@ -1394,39 +1394,39 @@ Learn System Design concepts and prepare for interviews using free resources.
 
 A curated list of awesome warez and piracy links
 
-## [Awesome Design Systems](https://github.com/alexpate/awesome-design-systems) ⭐ 26,473 | 🐛 12 | 📅 2026-11-13
+## [Awesome Design Systems](https://github.com/alexpate/awesome-design-systems) ⭐ 26,479 | 🐛 12 | 📅 2026-11-13
 
 💅🏻 ⚒ A collection of awesome design systems
 
-## [Awesome Shadcn Ui](https://github.com/birobirobiro/awesome-shadcn-ui) ⭐ 20,891 | 🐛 58 | 🌐 TypeScript | 📅 2026-11-30
+## [Awesome Shadcn Ui](https://github.com/birobirobiro/awesome-shadcn-ui) ⭐ 20,898 | 🐛 60 | 🌐 TypeScript | 📅 2026-11-30
 
 A curated list of awesome things related to shadcn/ui.
 
-## [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding) ⭐ 15,676 | 🐛 47 | 🌐 HTML | 📅 2026-07-21
+## [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding) ⭐ 15,679 | 🐛 49 | 🌐 HTML | 📅 2026-07-21
 
 Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.
 
-## [Awesome Nestjs](https://github.com/nestjs/awesome-nestjs) ⭐ 13,215 | 🐛 10 | 📅 2026-11-28
+## [Awesome Nestjs](https://github.com/nestjs/awesome-nestjs) ⭐ 13,214 | 🐛 10 | 📅 2026-11-28
 
 A curated list of awesome things related to NestJS 😎
 
-## [Awesome Ddd](https://github.com/heynickc/awesome-ddd) ⭐ 12,434 | 🐛 8 | 📅 2026-08-26
+## [Awesome Ddd](https://github.com/heynickc/awesome-ddd) ⭐ 12,435 | 🐛 9 | 📅 2026-08-26
 
 A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources
 
-## [Awesome Hacker Search Engines](https://github.com/edoardottt/awesome-hacker-search-engines) ⭐ 11,584 | 🐛 30 | 🌐 Shell | 📅 2026-11-13
+## [Awesome Hacker Search Engines](https://github.com/edoardottt/awesome-hacker-search-engines) ⭐ 11,589 | 🐛 31 | 🌐 Shell | 📅 2026-11-13
 
 A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more
 
-## [Awesome Langchain](https://github.com/kyrolabs/awesome-langchain) ⭐ 9,607 | 🐛 2 | 📅 2026-11-11
+## [Awesome Langchain](https://github.com/kyrolabs/awesome-langchain) ⭐ 9,609 | 🐛 2 | 📅 2026-11-11
 
 😎 Awesome list of tools and projects with the awesome LangChain framework
 
-## [Awesome Wpo](https://github.com/davidsonfellipe/awesome-wpo) ⭐ 9,207 | 🐛 78 | 📅 2026-10-16
+## [Awesome Wpo](https://github.com/davidsonfellipe/awesome-wpo) ⭐ 9,210 | 🐛 77 | 📅 2026-10-16
 
 :pencil: A curated list of Web Performance Optimization. Everyone can contribute here!
 
-## [Awesome Front End System Design](https://github.com/greatfrontend/awesome-front-end-system-design) ⭐ 8,653 | 🐛 1 | 📅 2026-11-10
+## [Awesome Front End System Design](https://github.com/greatfrontend/awesome-front-end-system-design) ⭐ 8,656 | 🐛 1 | 📅 2026-11-10
 
 Curated front end system design resources for interviews and learning
 
@@ -1442,15 +1442,15 @@ Tips and resources to prepare for Behavioral interviews.
 
 An awesome list of awesome YouTubers that teach about technology. Tutorials about web development, computer science, machine learning, game development, cybersecurity, and more.
 
-## [Awesome Chatgpt](https://github.com/sindresorhus/awesome-chatgpt) ⭐ 6,515 | 🐛 6 | 📅 2026-11-15
+## [Awesome Chatgpt](https://github.com/sindresorhus/awesome-chatgpt) ⭐ 6,520 | 🐛 6 | 📅 2026-11-15
 
 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI
 
-## [Awesome Llmops](https://github.com/tensorchord/Awesome-LLMOps) ⭐ 5,985 | 🐛 567 | 🌐 Shell | 📅 2026-11-16
+## [Awesome Llmops](https://github.com/tensorchord/Awesome-LLMOps) ⭐ 5,986 | 🐛 576 | 🌐 Shell | 📅 2026-11-16
 
 An awesome & curated list of best LLMOps tools for developers
 
-## [Awesome Css](https://github.com/awesome-css-group/awesome-css) ⭐ 5,674 | 🐛 35 | 📅 2026-11-24
+## [Awesome Css](https://github.com/awesome-css-group/awesome-css) ⭐ 5,674 | 🐛 36 | 📅 2026-11-24
 
 :art: A curated contents of amazing CSS :)
 
@@ -1458,23 +1458,23 @@ An awesome & curated list of best LLMOps tools for developers
 
 A curated list of the most important and useful resources about elasticsearch: articles, videos, blogs, tips and tricks, use cases. All about Elasticsearch!
 
-## [Awesome Totally Open Chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt) ⭐ 4,819 | 🐛 8 | 📅 2023-05-03
+## [Awesome Totally Open Chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt) ⭐ 4,820 | 🐛 8 | 📅 2023-05-03
 
 A list of totally open alternatives to ChatGPT
 
-## [Awesome Eslint](https://github.com/dustinspecker/awesome-eslint) ⭐ 4,777 | 🐛 26 | 📅 2026-10-24
+## [Awesome Eslint](https://github.com/dustinspecker/awesome-eslint) ⭐ 4,778 | 🐛 27 | 📅 2026-12-01
 
 A list of awesome ESLint plugins, configs, etc.
 
-## [Awesome Ipfs](https://github.com/ipfs/awesome-ipfs) ⭐ 4,634 | 🐛 17 | 🌐 JavaScript | 📅 2025-11-13
+## [Awesome Ipfs](https://github.com/ipfs/awesome-ipfs) ⭐ 4,634 | 🐛 18 | 🌐 JavaScript | 📅 2025-11-13
 
 Community list of awesome projects, apps, tools, pinning services and more related to IPFS.
 
-## [Awesome Jupyter](https://github.com/markusschanta/awesome-jupyter) ⭐ 4,704 | 🐛 19 | 📅 2026-11-30
+## [Awesome Jupyter](https://github.com/markusschanta/awesome-jupyter) ⭐ 4,704 | 🐛 19 | 📅 2026-12-01
 
 A curated list of awesome Jupyter projects, libraries and resources
 
-## [Awesome Deno](https://github.com/denolib/awesome-deno) ⭐ 4,417 | 🐛 2 | 📅 2026-11-27
+## [Awesome Deno](https://github.com/denolib/awesome-deno) ⭐ 4,417 | 🐛 1 | 📅 2026-11-27
 
 Curated list of awesome things related to Deno
 
@@ -1490,11 +1490,11 @@ A series of beautiful and practical landing page templates
 
 A collection of awesome API Security tools and resources. The focus goes to open-source tools and resources that benefit all the community.
 
-## [Awesome Learn Gamedev](https://github.com/dawdle-deer/awesome-learn-gamedev) ⭐ 3,625 | 🐛 10 | 📅 2026-06-01
+## [Awesome Learn Gamedev](https://github.com/dawdle-deer/awesome-learn-gamedev) ⭐ 3,624 | 🐛 10 | 📅 2026-06-01
 
 A curated collection of game development learning resources
 
-## [Awesome Arr](https://github.com/Ravencentric/awesome-arr) ⭐ 4,526 | 🐛 11 | 📅 2026-10-13
+## [Awesome Arr](https://github.com/Ravencentric/awesome-arr) ⭐ 4,529 | 🐛 12 | 📅 2026-10-13
 
 A collection of \*arrs and related stuff.
 
@@ -1502,43 +1502,43 @@ A collection of \*arrs and related stuff.
 
 Awesome Node.js Security resources
 
-## [Awesome Repos](https://github.com/pawelborkar/awesome-repos) ⭐ 3,536 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-08
+## [Awesome Repos](https://github.com/pawelborkar/awesome-repos) ⭐ 3,539 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-08
 
 A curated list of GitHub Repositories full of FREE Resources.
 
-## [Awesome List](https://github.com/0xor0ne/awesome-list) ⭐ 4,311 | 🐛 10 | 📅 2026-11-28
+## [Awesome List](https://github.com/0xor0ne/awesome-list) ⭐ 4,312 | 🐛 10 | 📅 2026-11-28
 
 Cybersecurity oriented awesome list
 
-## [Awesome Chat Gpt Repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories) ⭐ 3,407 | 🐛 130 | 🌐 Python | 📅 2026-11-29
+## [Awesome Chat Gpt Repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories) ⭐ 3,410 | 🐛 134 | 🌐 Python | 📅 2026-11-30
 
 A curated list of resources dedicated to open source GitHub repositories related to ChatGPT and OpenAI API
 
-## [Awesome Engineering Management](https://github.com/engineering-management/awesome-engineering-management) ⭐ 2,799 | 🐛 8 | 📅 2026-11-22
+## [Awesome Engineering Management](https://github.com/engineering-management/awesome-engineering-management) ⭐ 2,799 | 🐛 9 | 📅 2026-11-22
 
 Pointers and tools for learning and day-to-day practice of engineering management & leadership.
 
-## [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,130 | 🐛 35 | 📅 2026-01-04
+## [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,159 | 🐛 35 | 📅 2026-01-04
 
 The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
 
-## [Awesome Cursorrules](https://github.com/PatrickJS/awesome-cursorrules) ⭐ 41,202 | 🐛 141 | 🌐 JavaScript | 📅 2026-05-30
+## [Awesome Cursorrules](https://github.com/PatrickJS/awesome-cursorrules) ⭐ 41,207 | 🐛 140 | 🌐 JavaScript | 📅 2026-05-30
 
 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors
 
-## [Awesome Sysadmin](https://github.com/awesome-foss/awesome-sysadmin) ⭐ 35,863 | 🐛 0 | 📅 2026-10-22
+## [Awesome Sysadmin](https://github.com/awesome-foss/awesome-sysadmin) ⭐ 35,870 | 🐛 0 | 📅 2026-10-22
 
 A curated list of amazingly awesome open-source sysadmin resources.
 
-## [Awesome Llm](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,523 | 🐛 518 | 📅 2025-07-31
+## [Awesome Llm](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,531 | 🐛 516 | 📅 2025-07-31
 
 Awesome-LLM: a curated list of Large Language Model
 
-## [Awesome Tunneling](https://github.com/anderspitman/awesome-tunneling) ⭐ 22,102 | 🐛 3 | 🌐 Python | 📅 2026-11-17
+## [Awesome Tunneling](https://github.com/anderspitman/awesome-tunneling) ⭐ 22,105 | 🐛 5 | 🌐 Python | 📅 2026-12-01
 
 List of ngrok/Cloudflare Tunnel alternatives and other tunneling software and services. Focus on self-hosting.
 
-## [Awesome Oss Alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) ⭐ 19,915 | 🐛 166 | 🌐 Python | 📅 2025-09-03
+## [Awesome Oss Alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) ⭐ 19,915 | 🐛 165 | 🌐 Python | 📅 2025-09-03
 
 Awesome list of open-source startup alternatives to well-known SaaS products 🚀
 
@@ -1546,19 +1546,19 @@ Awesome list of open-source startup alternatives to well-known SaaS products �
 
 TensorFlow - A curated list of dedicated resources <http://tensorflow.org>
 
-## [Awesome Design](https://github.com/gztchan/awesome-design) ⭐ 17,846 | 🐛 81 | 📅 2024-07-04
+## [Awesome Design](https://github.com/gztchan/awesome-design) ⭐ 17,849 | 🐛 81 | 📅 2024-07-04
 
 🌟 Curated design resources from all over the world.
 
-## [Awesome Sre](https://github.com/dastergon/awesome-sre) ⭐ 13,800 | 🐛 125 | 📅 2025-08-28
+## [Awesome Sre](https://github.com/dastergon/awesome-sre) ⭐ 13,801 | 🐛 126 | 📅 2025-08-28
 
 A curated list of Site Reliability and Production Engineering resources.
 
-## [Awesome Math](https://github.com/rossant/awesome-math) ⭐ 17,024 | 🐛 2 | 🌐 Python | 📅 2026-11-23
+## [Awesome Math](https://github.com/rossant/awesome-math) ⭐ 17,028 | 🐛 0 | 🌐 Python | 📅 2026-12-01
 
 A curated list of awesome mathematics resources
 
-## [Awesome Postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,197 | 🐛 159 | 📅 2026-11-05
+## [Awesome Postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,199 | 🐛 161 | 📅 2026-12-01
 
 A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql
 
@@ -1566,19 +1566,19 @@ A curated list of awesome PostgreSQL software, libraries, tools and resources, i
 
 A curated list to learn about distributed systems
 
-## [Awesome System Design](https://github.com/madd86/awesome-system-design) ⭐ 12,673 | 🐛 37 | 📅 2026-11-24
+## [Awesome System Design](https://github.com/madd86/awesome-system-design) ⭐ 12,673 | 🐛 38 | 📅 2026-11-24
 
 A curated list of awesome System Design (A.K.A. Distributed Systems) resources.
 
-## [Awesome Database Learning](https://github.com/pingcap/awesome-database-learning) ⭐ 11,274 | 🐛 18 | 📅 2024-08-29
+## [Awesome Database Learning](https://github.com/pingcap/awesome-database-learning) ⭐ 11,275 | 🐛 18 | 📅 2024-08-29
 
 A list of learning materials to understand databases internals
 
-## [Awesome Software Architecture](https://github.com/mehdihadeli/awesome-software-architecture) ⭐ 11,852 | 🐛 65 | 🌐 TypeScript | 📅 2026-11-25
+## [Awesome Software Architecture](https://github.com/mehdihadeli/awesome-software-architecture) ⭐ 11,854 | 🐛 67 | 🌐 TypeScript | 📅 2026-11-25
 
 📚 A curated list of awesome articles, videos, and other resources to learn and practice software architecture, patterns, and principles.
 
-## [Awesome Cold Showers](https://github.com/hwayne/awesome-cold-showers) ⭐ 7,343 | 🐛 10 | 📅 2024-01-05
+## [Awesome Cold Showers](https://github.com/hwayne/awesome-cold-showers) ⭐ 7,342 | 🐛 10 | 📅 2024-01-05
 
 For when people get too hyped up about things
 
@@ -1586,7 +1586,7 @@ For when people get too hyped up about things
 
 🔥 Awesome list of resources on Web Development.
 
-## [Awesome Uses](https://github.com/wesbos/awesome-uses) ⭐ 5,312 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-28
+## [Awesome Uses](https://github.com/wesbos/awesome-uses) ⭐ 5,313 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-28
 
 A list of /uses pages detailing developer setups, gear, software and configs.
 
@@ -1594,7 +1594,7 @@ A list of /uses pages detailing developer setups, gear, software and configs.
 
 This repository contains best profile readme's for your reference.
 
-## [Awesome Pwa](https://github.com/hemanth/awesome-pwa) ⭐ 4,958 | 🐛 23 | 🌐 JavaScript | 📅 2026-11-26
+## [Awesome Pwa](https://github.com/hemanth/awesome-pwa) ⭐ 4,958 | 🐛 32 | 🌐 JavaScript | 📅 2026-11-26
 
 Awesome list of progressive web apps!
 
@@ -1602,19 +1602,19 @@ Awesome list of progressive web apps!
 
 A list of amazing Newsletters
 
-## [Awesome K S Resources](https://github.com/tomhuang12/awesome-k8s-resources) ⭐ 4,251 | 🐛 85 | 📅 2025-05-20
+## [Awesome K S Resources](https://github.com/tomhuang12/awesome-k8s-resources) ⭐ 4,252 | 🐛 85 | 📅 2025-05-20
 
 A curated list of awesome Kubernetes tools and resources.
 
-## [Awesome Certificates](https://github.com/PanXProject/awesome-certificates) ⭐ 6,035 | 🐛 58 | 🌐 HTML | 📅 2026-11-25
+## [Awesome Certificates](https://github.com/PanXProject/awesome-certificates) ⭐ 6,038 | 🐛 58 | 🌐 HTML | 📅 2026-11-25
 
 Curated list of 20,000+ hours and 200+ free courses with certificates in IT, CS, Design and Business.
 
-## [Awesome Ai Devtools](https://github.com/jamesmurdza/awesome-ai-devtools) ⭐ 4,001 | 🐛 607 | 📅 2026-08-27
+## [Awesome Ai Devtools](https://github.com/jamesmurdza/awesome-ai-devtools) ⭐ 4,001 | 🐛 613 | 📅 2026-08-27
 
 Curated list of AI-powered developer tools.
 
-## [Awesome Web Components](https://github.com/web-padawan/awesome-web-components) ⭐ 3,636 | 🐛 25 | 📅 2026-10-15
+## [Awesome Web Components](https://github.com/web-padawan/awesome-web-components) ⭐ 3,637 | 🐛 21 | 📅 2026-10-15
 
 A curated list of awesome Web Components resources.
 
@@ -1622,19 +1622,19 @@ A curated list of awesome Web Components resources.
 
 A curated list with resources about node-based UIs
 
-## [Awesome Bun](https://github.com/oven-sh/awesome-bun) ⭐ 3,683 | 🐛 104 | 📅 2025-07-20
+## [Awesome Bun](https://github.com/oven-sh/awesome-bun) ⭐ 3,683 | 🐛 105 | 📅 2025-07-20
 
 ⚡️ A curated list of awesome things related to Bun
 
-## [Awesome Generative Ai](https://github.com/filipecalegario/awesome-generative-ai) ⭐ 3,581 | 🐛 450 | 📅 2025-12-18
+## [Awesome Generative Ai](https://github.com/filipecalegario/awesome-generative-ai) ⭐ 3,582 | 🐛 451 | 📅 2025-12-18
 
 A curated list of Generative AI tools, works, models, and references
 
-## [Awesome No Login Web Apps](https://github.com/aviaryan/awesome-no-login-web-apps) ⭐ 3,445 | 🐛 595 | 📅 2026-09-25
+## [Awesome No Login Web Apps](https://github.com/aviaryan/awesome-no-login-web-apps) ⭐ 3,444 | 🐛 603 | 📅 2026-09-25
 
 🚀 Awesome (free) web apps that work without login
 
-## [Awesome Html](https://github.com/diegocard/awesome-html5) ⭐ 2,833 | 🐛 19 | 📅 2023-09-26
+## [Awesome Html](https://github.com/diegocard/awesome-html5) ⭐ 2,834 | 🐛 19 | 📅 2023-09-26
 
 :memo: A curated list of awesome HTML5 resources
 
@@ -1642,31 +1642,31 @@ A curated list of Generative AI tools, works, models, and references
 
 A list of history's greatest software engineers and tech pioneers
 
-## [Awesome Mcp Servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 98,661 | 🐛 5,763 | 📅 2026-11-30
+## [Awesome Mcp Servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 98,708 | 🐛 5,901 | 📅 2026-12-01
 
 A collection of MCP servers.
 
-## [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,582 | 🐛 172 | 📅 2026-11-29
+## [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,595 | 🐛 172 | 📅 2026-11-30
 
 A topic-centric list of HQ open datasets.
 
-## [Awesome Deepseek Integration](https://github.com/deepseek-ai/awesome-deepseek-integration) ⭐ 40,085 | 🐛 227 | 📅 2026-11-13
+## [Awesome Deepseek Integration](https://github.com/deepseek-ai/awesome-deepseek-integration) ⭐ 40,093 | 🐛 227 | 📅 2026-11-13
 
 Integrate the DeepSeek API into popular softwares
 
-## [Awesome Github Profile Readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) ⭐ 31,702 | 🐛 778 | 📅 2026-09-11
+## [Awesome Github Profile Readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) ⭐ 31,708 | 🐛 778 | 📅 2026-09-11
 
 😎 A curated list of awesome GitHub Profile which updates in real time
 
-## [Awesome Actions](https://github.com/sdras/awesome-actions) ⭐ 28,478 | 🐛 387 | 📅 2024-09-01
+## [Awesome Actions](https://github.com/sdras/awesome-actions) ⭐ 28,481 | 🐛 392 | 📅 2024-09-01
 
 A curated list of awesome actions to use on GitHub
 
-## [Awesome Privacy](https://github.com/pluja/awesome-privacy) ⭐ 20,391 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-25
+## [Awesome Privacy](https://github.com/pluja/awesome-privacy) ⭐ 20,398 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01
 
 Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
 
-## [Awesome Db Tools](https://github.com/mgramin/awesome-db-tools) ⭐ 5,375 | 🐛 220 | 📅 2026-10-03
+## [Awesome Db Tools](https://github.com/mgramin/awesome-db-tools) ⭐ 5,376 | 🐛 221 | 📅 2026-10-03
 
 Everything that makes working with databases easier
 
@@ -1674,23 +1674,23 @@ Everything that makes working with databases easier
 
 \[Legacy] Data & AI Notebook templates catalog organized by tools, following the IMO (input, model, output) framework for easy usage and discovery..
 
-## [Awesome Web Archiving](https://github.com/iipc/awesome-web-archiving) ⭐ 2,696 | 🐛 18 | 📅 2026-11-06
+## [Awesome Web Archiving](https://github.com/iipc/awesome-web-archiving) ⭐ 2,697 | 🐛 18 | 📅 2026-11-06
 
 An Awesome List for getting started with web archiving
 
-## [Awesome Engineering Team Management](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2,647 | 🐛 4 | 📅 2026-11-23
+## [Awesome Engineering Team Management](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2,647 | 🐛 4 | 📅 2026-11-30
 
 👔 How to transition from software development to engineering management
 
-## [Awesome Music](https://github.com/noteflakes/awesome-music) ⭐ 2,558 | 🐛 75 | 📅 2026-05-27
+## [Awesome Music](https://github.com/noteflakes/awesome-music) ⭐ 2,561 | 🐛 75 | 📅 2026-05-27
 
 Awesome Music Projects
 
-## [Awesome Whisper](https://github.com/sindresorhus/awesome-whisper) ⭐ 2,438 | 🐛 7 | 📅 2026-09-17
+## [Awesome Whisper](https://github.com/sindresorhus/awesome-whisper) ⭐ 2,440 | 🐛 7 | 📅 2026-09-17
 
 🔊 Awesome list for Whisper — an open-source AI-powered speech recognition system developed by OpenAI
 
-## [Awesome Fonts](https://github.com/brabadu/awesome-fonts) ⭐ 2,117 | 🐛 1 | 📅 2026-11-29
+## [Awesome Fonts](https://github.com/brabadu/awesome-fonts) ⭐ 2,117 | 🐛 0 | 📅 2026-12-01
 
 Curated list of fonts and everything
 
@@ -1714,11 +1714,11 @@ Awesome materials about database development.
 
 Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. which are related to AWS Security
 
-## [Awesome Developer First](https://github.com/agamm/awesome-developer-first) ⭐ 1,902 | 🐛 3 | 📅 2026-11-09
+## [Awesome Developer First](https://github.com/agamm/awesome-developer-first) ⭐ 1,903 | 🐛 3 | 📅 2026-11-09
 
 A curated list of awesome developer-first tools products.
 
-## [Awesome Web Animation](https://github.com/sergey-pimenov/awesome-web-animation) ⭐ 1,612 | 🐛 14 | 🌐 JavaScript | 📅 2026-09-20
+## [Awesome Web Animation](https://github.com/sergey-pimenov/awesome-web-animation) ⭐ 1,612 | 🐛 15 | 🌐 JavaScript | 📅 2026-09-20
 
 A list of awesome web animation libraries, books, apps etc.
 
@@ -1726,11 +1726,11 @@ A list of awesome web animation libraries, books, apps etc.
 
 A curated list for when naming things is done right.
 
-## [Awesome Playwright](https://github.com/mxschmitt/awesome-playwright) ⭐ 1,624 | 🐛 31 | 📅 2026-11-17
+## [Awesome Playwright](https://github.com/mxschmitt/awesome-playwright) ⭐ 1,628 | 🐛 32 | 📅 2026-11-17
 
 A curated list of awesome tools, utils and projects using Playwright
 
-## [Awesome Webaudio](https://github.com/notthetup/awesome-webaudio) ⭐ 1,409 | 🐛 12 | 📅 2026-11-30
+## [Awesome Webaudio](https://github.com/notthetup/awesome-webaudio) ⭐ 1,410 | 🐛 19 | 📅 2026-11-30
 
 A curated list of awesome WebAudio packages and resources.
 
@@ -1750,7 +1750,7 @@ A curated list of UI styleguides — 😎💄
 
 Curated list of awesome Template Literal Types examples
 
-## [Awesome Stacks](https://github.com/ethibox/awesome-stacks) ⭐ 1,317 | 🐛 4 | 🌐 Dockerfile | 📅 2026-11-27
+## [Awesome Stacks](https://github.com/ethibox/awesome-stacks) ⭐ 1,317 | 🐛 4 | 🌐 Dockerfile | 📅 2026-12-01
 
 Deploy 150+ open-source web apps with one Docker command
 
@@ -1758,7 +1758,7 @@ Deploy 150+ open-source web apps with one Docker command
 
 A curated list of amazingly awesome free (stock) photo resources inspired by all the other awesomes.
 
-## [Awesome Regression Testing](https://github.com/mojoaxel/awesome-regression-testing) ⭐ 2,431 | 🐛 37 | 📅 2026-10-02
+## [Awesome Regression Testing](https://github.com/mojoaxel/awesome-regression-testing) ⭐ 2,432 | 🐛 38 | 📅 2026-10-02
 
 🕶️ A curated list of resources around the topic: visual regression testing
 
@@ -1770,7 +1770,7 @@ A list of awesome tools, ideas, prompt engineering tools, colabs, models, and he
 
 A curated list of threat modeling resources (Books, courses - free and paid, videos, tools, tutorials and workshops to practice on ) for learning Threat modeling and initial phases of security review.
 
-## [Awesome Devsecops](https://github.com/JakobTheDev/awesome-devsecops) ⭐ 1,766 | 🐛 51 | 📅 2024-08-02
+## [Awesome Devsecops](https://github.com/JakobTheDev/awesome-devsecops) ⭐ 1,765 | 🐛 51 | 📅 2024-08-02
 
 Curating the best DevSecOps resources and tooling.
 
@@ -1786,11 +1786,11 @@ List of GitHub profiles that have awesome customisation, that you can use for in
 
 A curated list of resources dedicated to reinforcement learning applied to cyber security.
 
-## [Awesome Useful Websites](https://github.com/atakanaltok/awesome-useful-websites) ⭐ 1,330 | 🐛 253 | 📅 2026-05-28
+## [Awesome Useful Websites](https://github.com/atakanaltok/awesome-useful-websites) ⭐ 1,333 | 🐛 257 | 📅 2026-05-28
 
 Hand-curated list of awesome and useful websites
 
-## [Awesome Sites To Test On](https://github.com/BMayhew/awesome-sites-to-test-on) ⭐ 1,122 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-28
+## [Awesome Sites To Test On](https://github.com/BMayhew/awesome-sites-to-test-on) ⭐ 1,124 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01
 
 A curated list of sites to practice testing on
 
@@ -1818,11 +1818,11 @@ A curated list of resources and projects for working with AWS CloudFormation.
 
 Curated list of Creative Technology groups, companies, studios, collectives, etc.
 
-## [Awesome Stylelint](https://github.com/stylelint/awesome-stylelint) ⭐ 532 | 🐛 0 | 📅 2026-11-01
+## [Awesome Stylelint](https://github.com/stylelint/awesome-stylelint) ⭐ 532 | 🐛 1 | 📅 2026-12-01
 
 A list of awesome Stylelint plugins, configs, etc.
 
-## [Awesome Integration](https://github.com/stn1slv/awesome-integration) ⭐ 573 | 🐛 0 | 🌐 Markdown | 📅 2026-11-26
+## [Awesome Integration](https://github.com/stn1slv/awesome-integration) ⭐ 573 | 🐛 0 | 🌐 Markdown | 📅 2026-12-01
 
 A curated list of awesome system integration software and resources.
 
@@ -1834,11 +1834,11 @@ Create resumes and CV with awesome-resumes. Practical tips, guidelines, guide, e
 
 A curated list of information and resources about authorization.
 
-## [Awesome Open Source Data Engineering](https://github.com/pracdata/awesome-open-source-data-engineering) ⭐ 634 | 🐛 22 | 📅 2025-03-12
+## [Awesome Open Source Data Engineering](https://github.com/pracdata/awesome-open-source-data-engineering) ⭐ 635 | 🐛 22 | 📅 2025-03-12
 
 A curated list of open source tools used in analytics platforms and data engineering ecosystem
 
-## [Awesome Websites](https://github.com/StanForever/awesome-websites) ⭐ 464 | 🐛 148 | 📅 2026-11-15
+## [Awesome Websites](https://github.com/StanForever/awesome-websites) ⭐ 464 | 🐛 143 | 📅 2026-11-15
 
 A curated list of awesome websites
 
@@ -1846,7 +1846,7 @@ A curated list of awesome websites
 
 A curated list of awesome philosophy
 
-## [Awesome Handbooks](https://github.com/hkdobrev/awesome-handbooks) ⭐ 270 | 🐛 0 | 📅 2024-06-16
+## [Awesome Handbooks](https://github.com/hkdobrev/awesome-handbooks) ⭐ 271 | 🐛 0 | 📅 2024-06-16
 
 A curated list of awesome company handbooks
 
@@ -1878,7 +1878,7 @@ Awesome Svelte: Useful resources for developing Svelte applications
 
 A list of resources and projects to help learn about audio
 
-## [Awesome Plugins](https://github.com/targed/Awesome-Plugins) ⭐ 154 | 🐛 159 | 🌐 JSON | 📅 2026-11-30
+## [Awesome Plugins](https://github.com/targed/Awesome-Plugins) ⭐ 154 | 🐛 159 | 🌐 JSON | 📅 2026-12-01
 
 Awesome-Plugins is a GitHub repository that serves as a comprehensive list of plugins, add-ons, and extensions for ChatGPT, as well as other language models that are compatible with the GPT architecture.
 
@@ -1918,4 +1918,4 @@ It contains list of repos(sorted by their stars) using one of the following libr
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
